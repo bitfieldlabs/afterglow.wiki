@@ -1,27 +1,19 @@
 This is the BOM for PCB v1.1.
 
-
-Writing on GitHub / Organizing information with tables
-Organizing information with tables
-
-You can build tables to organize information in comments, issues, pull requests, and wikis.
-Creating a table
-
-You can create tables with pipes | and hyphens -. Hyphens are used to create each column's header, while pipes separate each column. You must include a blank line before your table in order for it to correctly render.
-
-
 | Component     | Description   | Link  | #  |Cost  |
 | ------------- | ------------- | ----- | -- |----- |
-| J137_IN, J137_OUT, J138_OUT | Molex Connector 1x9, 0.156" |  | 3 |  | 
-
+| J137_IN, J137_OUT, J138_OUT | Molex Connector 1x9, 0.156" |  | 3 |  |
+| J136_OUT | Molex Connector 1x3, 0.156" |  | 1 |  |
+| J3 (18V) | Molex Connector 1x2, 0.156" |  | 1 |  |
+| J133_IN, J133_OUT, J34_OUT, J135_OUT | Molex Connector 1x9, 0.1" |  | 4 |  |
 
 
 * Reference,Value,Library,Library Ref
-* J1,J137_IN_C,conn,Conn_01x09_Male
-* J4,J137_OUT_C,conn,Conn_01x09_Male
-* J5,J133_OUT_R,conn,Conn_01x09_Male
+  * J1,J137_IN_C,conn,Conn_01x09_Male
+  * J4,J137_OUT_C,conn,Conn_01x09_Male
+  * J5,J133_OUT_R,conn,Conn_01x09_Male
 * F1,5A SB,device,Fuse
-* J3,Conn_Power,conn,Conn_01x02
+  * J3,Conn_Power,conn,Conn_01x02
 * R1-R8,1k,device,R
 * U3,5V_Regulator,regul,LM7805_TO220
 * C1,0.33,device,C_Small
@@ -76,7 +68,7 @@ You can create tables with pipes | and hyphens -. Hyphens are used to create eac
 * D2,1N4004,device,D
 * C4,1000uF,device,CP
 * R18-R28,220,device,R
-* J7,J138_OUT_C,conn,Conn_01x09_Male
-* J6,J134_OUT_R,conn,Conn_01x09_Male
-* J8,J135_OUT_R,conn,Conn_01x09_Male
-* J9,136_OUT_C,conn,Conn_01x03_Male
+  * J7,J138_OUT_C,conn,Conn_01x09_Male
+  * J6,J134_OUT_R,conn,Conn_01x09_Male
+  * J8,J135_OUT_R,conn,Conn_01x09_Male
+  * J9,136_OUT_C,conn,Conn_01x03_Male
