@@ -8,5 +8,4 @@ The basic principle involves resampling of the original lamp matrix signals at 4
 
 The resampled signal is output via serial to parallel shift registers an driven by 16 MOSFETs.
 
-A short video demonstrates the effect in my Whitewater pinball machine:
-<iframe src="https://player.vimeo.com/video/248579242" width="640" height="360" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
+A [short video](https://vimeo.com/248579242) demonstrates the effect in my Whitewater pinball machine.
