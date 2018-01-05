@@ -2,3 +2,4 @@ Pinball machines use a lamp matrix to drive the lamps on the playfield, in the c
 
 The lamp matrix is controlled by [multiplexing](https://en.wikipedia.org/wiki/Multiplexing) the signals. This is achieved by enabling the columns one after the other in a very fast way. As both the originally used incascendent bulbs and the human eye are slower than this fast switching this multiplexing is not visible.
 
+WPC machines update the lamp matrix every 16 milliseconds, i.e. with a frequency of 62.5Hz. For an 8x8 matrix this means that the signal for an individual column is turned on for 2ms and then becomes inactive for the following 14ms. To account for the fact the the lamp is driven only 1/8th of the time the 6.3V bulbs are powered with 18V from the power driver board.
