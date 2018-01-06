@@ -14,7 +14,7 @@ The following image shows columns 1 and 2 as it is driven from the WPC Power Dri
 If we look closely at the column transition we can see that there is a gap inbetween where no column is activated:
 ![WPC Column 1 to 2 transition](https://github.com/smyp/afterglow/blob/master/scopes/WPC/wh20_col1_col2_switch_zoom.png)
 
-Note that these graphs were produced with a Whitewater [Home ROM LH6 revision](http://mirror2.ipdb.org/files/2768/ww_lh6.zip). This ROM already contains the improvements for anti-ghosting (see below).
+Note that these graphs were produced with a Whitewater [Home ROM LH6 revision](http://mirror2.ipdb.org/files/2768/ww_lh6.zip). This ROM already contains the improvements for anti-ghosting (see [below](https://github.com/smyp/afterglow/wiki/Lamp-Matrix-Basics#ghosting)).
 
 # Ghosting
 
