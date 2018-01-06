@@ -11,4 +11,10 @@ WPC machines update the lamp matrix every 16 milliseconds, i.e. with a frequency
 The following image shows columns 1 and 2 as it is driven from the WPC Power Driver Board. The example comes from an Whitewater pinball machine.
 ![Column 1 and 2 Signal from a WPC PDB](https://github.com/smyp/afterglow/blob/master/scopes/WPC/wh20_col1_col2.png)
 
+If we look closely at the column transition we can see that there is a gap inbetween where no column is activated:
+[https://github.com/smyp/afterglow/blob/master/scopes/WPC/wh20_col1_col2_switch_zoom.png](WPC Col 1 to 2 transition)
+
 # Ghosting
+
+
+# Driving Incascendent Bulbs
