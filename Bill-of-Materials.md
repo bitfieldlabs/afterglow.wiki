@@ -1,7 +1,7 @@
 This is the BOM for PCB v1.1.
 
-| Ref | Value | Component |
-|-----|-------|-----------|
+| Ref | Value | Component | Link |
+|-----|-------|-----------|------|
 | C1 | 0.33 | Capacitors_SMD |
 | C2 | 0.1 | Capacitors_SMD |
 | C3 | 0.33 | Capacitors_SMD |
@@ -30,6 +30,6 @@ This is the BOM for PCB v1.1.
 | RN2,4,5,6 | 10k | Resistors Array SIP9 |
 | SW1 | CFG | SW_DIP_x4_W7.62mm_Slide |
 | U1,2 | 74LS165 | DIP-16 |
-| U3 | 5V_Regulator | TO_SOT_Packages_THT:TO-220_Vertical |  |  | |
-| U4 | arduino_nano | arduino_nano:arduino_mini |  |  | |
+| U3 | 5V_Regulator | TO-220_Vertical |
+| U4 | arduino_nano | arduino_nano:arduino_mini |
 | U5,6 | 74HC595 | DIP-16 |
