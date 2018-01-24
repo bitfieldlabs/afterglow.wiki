@@ -24,7 +24,7 @@ This is the BOM for PCB v1.1.
 | RN3 | 2k | Resistors Array SIP9 | [652-4309R-1LF-2K](https://www.mouser.ch/ProductDetail/652-4309R-1LF-2K) |
 | RN2,4,5,6 | 10k | Resistors Array SIP9 | [652-4609X-1LF-10K](https://www.mouser.ch/ProductDetail/652-4609X-1LF-10K) |
 | SW1 |  | DIP Switch 4 Positions | [710-418117270904](https://www.mouser.ch/ProductDetail/710-418117270904) |
-| U1,2 | 74LS165 | DIP-16 |
-| U3 | 5V_Regulator | TO-220_Vertical | [580-OKI78SR5-1.5W36C](https://www.mouser.ch/ProductDetail/580-OKI78SR5-1.5W36C) |
+| U1,2 |  | 74HC165 | [757-TC74HC165AFELF](https://www.mouser.ch/ProductDetail/757-TC74HC165AFELF) |
+| U3 |  | 5V Step down regulator | [580-OKI78SR5-1.5W36C](https://www.mouser.ch/ProductDetail/580-OKI78SR5-1.5W36C) |
 | U4 | arduino_nano | arduino nano |
 | U5,6 | 74HC595 | DIP-16 | [595-SN74HC595NE4](https://www.mouser.ch/ProductDetail/595-SN74HC595NE4) |
