@@ -13,7 +13,7 @@ This is the BOM for PCB v1.1.
 | J2,J5,J6,J8 |  | Molex_KK 9 Pins 2.54mm | [538-22-27-2091](https://www.mouser.ch/ProductDetail/538-22-27-2091) |
 | J3 | Conn_Power | Molex_KK-41791-02_02x3.96mm_Straight | [538-09-93-0200](https://www.mouser.ch/ProductDetail/538-09-93-0200) |
 | J9 | 136_OUT_C | Molex_KK-41791-03_03x3.96mm_Straight | [538-09-52-4034](https://www.mouser.ch/ProductDetail/538-09-52-4034) |
-| Q1-Q8 |  | 2N3904 | 
+| Q1-Q8 |  | 2N3904 | [833-2N3904-AP](https://www.mouser.ch/ProductDetail/833-2N3904-AP) |
 | Q9-Q16 | FQP27P06 | TO-220_Vertical | [512-FQP27P06](https://www.mouser.ch/ProductDetail/512-FQP27P06) |
 | Q17-Q24 | FQP30N06L | TO-220_Vertical | [512-FQP30N06](https://www.mouser.ch/ProductDetail/512-FQP30N06) |
 | R1-R8 | 1k | Resistors 0805 |
