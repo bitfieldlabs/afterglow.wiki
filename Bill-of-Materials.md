@@ -10,7 +10,7 @@ This is the BOM for PCB v1.1.
 | D2 | 1N4004 | Diodes_THT |
 | F1 | 5A SB | Fuseholder6x32 | [576-01000020Z](https://www.mouser.ch/ProductDetail/576-01000020Z) |
 | J1 | J137_IN_C | Molex_KK-41791-9_9x3.96mm_Straight |
-| J2,J5,J6,J8 |  | Molex_KK 9 Pins 2.54mm | [512-FQP30N06](https://www.mouser.ch/ProductDetail/512-FQP30N06) |
+| J2,J5,J6,J8 |  | Molex_KK 9 Pins 2.54mm | [538-22-27-2091](https://www.mouser.ch/ProductDetail/538-22-27-2091) |
 | J3 | Conn_Power | Molex_KK-41791-02_02x3.96mm_Straight | [538-09-93-0200](https://www.mouser.ch/ProductDetail/538-09-93-0200) |
 | J4 | J137_OUT_C | Molex_KK-41791-9_9x3.96mm_Straight |
 | J7 | J138_OUT_C | Molex_KK-41791-9_9x3.96mm_Straight |
