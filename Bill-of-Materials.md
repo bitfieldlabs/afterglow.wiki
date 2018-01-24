@@ -3,9 +3,9 @@ This is the BOM for PCB v1.1.
 | Ref | Value | Component | Link |
 |-----|-------|-----------|------|
 | C1, C3 | 0.33uF | Capacitor SMD | [80-C0805C334K3RAUTO](https://www.mouser.ch/ProductDetail/80-C0805C334K3RAUTO) |
-| C2 | 0.1uF | Capacitors SMD |
+| C2 | 0.1uF | Capacitor SMD | [80-C0805C104J5RAUTO](https://www.mouser.ch/ProductDetail/80-C0805C104J5RAUTO) |
 | C4 | 1000uF | Capacitor THT | [667-EEU-FS1V102LB](https://www.mouser.ch/ProductDetail/667-EEU-FS1V102LB) |
-| D1 | | LED 0805 |
+| D1 | | LED 0805 | [630-HSML-C170-T0000](https://www.mouser.ch/ProductDetail/630-HSML-C170-T0000) |
 | D2 |  | 1N4004 |
 | F1 | 5A SB | Fuseholder6x32 | [576-01000020Z](https://www.mouser.ch/ProductDetail/576-01000020Z) |
 | J1,J4,J7 |  | Molex_KK 9 Pins 3.96mm | [538-09-65-2098](https://www.mouser.ch/ProductDetail/538-09-65-2098) |
