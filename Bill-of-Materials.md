@@ -1,6 +1,7 @@
 This is the BOM for PCB v1.1.
 
 | Ref | Value | Component |
+|-----|-------|-----------|
 | C1 | 0.33 | Capacitors_SMD |
 | C2 | 0.1 | Capacitors_SMD |
 | C3 | 0.33 | Capacitors_SMD |
