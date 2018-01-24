@@ -2,10 +2,10 @@ This is the BOM for PCB v1.1.
 
 | Ref | Value | Component | Link |
 |-----|-------|-----------|------|
-| C1 | 0.33 | Capacitors_SMD |
-| C2 | 0.1 | Capacitors_SMD |
-| C3 | 0.33 | Capacitors_SMD |
-| C4 | 1000uF | Capacitors_THT |
+| C1 | 0.33 | Capacitors SMD |
+| C2 | 0.1 | Capacitors SMD |
+| C3 | 0.33 | Capacitor SMD |
+| C4 | 1000uF | Capacitor THT | [667-EEU-FS1V102LB](https://www.mouser.ch/ProductDetail/667-EEU-FS1V102LB) |
 | D1 | | LED 0805 |
 | D2 |  | 1N4004 |
 | F1 | 5A SB | Fuseholder6x32 | [576-01000020Z](https://www.mouser.ch/ProductDetail/576-01000020Z) |
