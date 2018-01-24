@@ -20,10 +20,10 @@ This is the BOM for PCB v1.1.
 | R9 | 220 | Resistors 0805 |
 | R10-R18 | 10k | Resistors 0805 |
 | R21-R28 | 220 | Resistors 0805 |
-| RN1 | 390 | Resistors Array SIP9 |
+| RN1 | 390 | Resistors Array SIP9 | [652-4609X-1LF-390](https://www.mouser.ch/ProductDetail/652-4609X-1LF-390) |
 | RN3 | 2k | Resistors Array SIP9 | [652-4309R-1LF-2K](https://www.mouser.ch/ProductDetail/652-4309R-1LF-2K) |
-| RN2,4,5,6 | 10k | Resistors Array SIP9 |
-| SW1 | CFG | SW_DIP_x4_W7.62mm_Slide |
+| RN2,4,5,6 | 10k | Resistors Array SIP9 | [652-4609X-1LF-10K](https://www.mouser.ch/ProductDetail/652-4609X-1LF-10K) |
+| SW1 |  | DIP Switch 4 Positions | [710-418117270904](https://www.mouser.ch/ProductDetail/710-418117270904) |
 | U1,2 | 74LS165 | DIP-16 |
 | U3 | 5V_Regulator | TO-220_Vertical | [580-OKI78SR5-1.5W36C](https://www.mouser.ch/ProductDetail/580-OKI78SR5-1.5W36C) |
 | U4 | arduino_nano | arduino nano |
