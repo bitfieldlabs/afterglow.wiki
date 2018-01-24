@@ -26,5 +26,5 @@ This is the BOM for PCB v1.1.
 | SW1 |  | DIP Switch 4 Positions | [710-418117270904](https://www.mouser.ch/ProductDetail/710-418117270904) |
 | U1,2 |  | 74HC165 | [757-TC74HC165AFELF](https://www.mouser.ch/ProductDetail/757-TC74HC165AFELF) |
 | U3 |  | 5V Step down regulator | [580-OKI78SR5-1.5W36C](https://www.mouser.ch/ProductDetail/580-OKI78SR5-1.5W36C) |
-| U4 | arduino_nano | arduino nano |
+| U4 |  | arduino nano | [992-ARD-NANO30NP](https://www.mouser.ch/ProductDetail/992-ARD-NANO30NP) |
 | U5,6 | 74HC595 | DIP-16 | [595-SN74HC595NE4](https://www.mouser.ch/ProductDetail/595-SN74HC595NE4) |
