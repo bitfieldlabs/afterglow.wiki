@@ -1,74 +1,34 @@
 This is the BOM for PCB v1.1.
 
-| Component     | Description   | Link  | #  |Cost  |
-| ------------- | ------------- | ----- | -- |----- |
-| J137_IN, J137_OUT, J138_OUT | Molex Connector 1x9, 0.156" |  | 3 |  |
-| J136_OUT | Molex Connector 1x3, 0.156" |  | 1 |  |
-| J3 (18V) | Molex Connector 1x2, 0.156" |  | 1 |  |
-| J133_IN, J133_OUT, J34_OUT, J135_OUT | Molex Connector 1x9, 0.1" |  | 4 |  |
-
-
-* Reference,Value,Library,Library Ref
-  * J1,J137_IN_C,conn,Conn_01x09_Male
-  * J4,J137_OUT_C,conn,Conn_01x09_Male
-  * J5,J133_OUT_R,conn,Conn_01x09_Male
-* F1,5A SB,device,Fuse
-  * J3,Conn_Power,conn,Conn_01x02
-* R1-R8,1k,device,R
-* U3,5V_Regulator,regul,LM7805_TO220
-* C1,0.33,device,C_Small
-* C2,0.1,device,C_Small
-* RN4,10k,device,R_Network08
-* Q1,2N3904,device,Q_NPN_EBC
-* R10,10k,device,R
-* Q9,FQP27P06,transistors,IRF9540N
-* RN3,2k,device,R_Network08
-* Q2,2N3904,device,Q_NPN_EBC
-* R11,10k,device,R
-* Q10,FQP27P06,transistors,IRF9540N
-* Q3,2N3904,device,Q_NPN_EBC
-* R12,10k,device,R
-* Q11,FQP27P06,transistors,IRF9540N
-* Q4,2N3904,device,Q_NPN_EBC
-* R13,10k,device,R
-* Q12,FQP27P06,transistors,IRF9540N
-* Q5,2N3904,device,Q_NPN_EBC
-* R14,10k,device,R
-* Q13,FQP27P06,transistors,IRF9540N
-* Q6,2N3904,device,Q_NPN_EBC
-* R15,10k,device,R
-* Q14,FQP27P06,transistors,IRF9540N
-* Q7,2N3904,device,Q_NPN_EBC
-* R16,10k,device,R
-* Q15,FQP27P06,transistors,IRF9540N
-* Q8,2N3904,device,Q_NPN_EBC
-* R17,10k,device,R
-* Q16,FQP27P06,transistors,IRF9540N
-* Q17,FQP30N06L,transistors,IRF540N
-* RN6,10k,device,R_Network08
-* RN5,10k,device,R_Network08
-* Q18,FQP30N06L,transistors,IRF540N
-* Q19,FQP30N06L,transistors,IRF540N
-* Q20,FQP30N06L,transistors,IRF540N
-* Q21,FQP30N06L,transistors,IRF540N
-* Q22,FQP30N06L,transistors,IRF540N
-* Q23,FQP30N06L,transistors,IRF540N
-* Q24,FQP30N06L,transistors,IRF540N
-* U1,74LS165,74xx,74LS165
-* U2,74LS165,74xx,74LS165
-* RN1,390,device,R_Network08
-* RN2,10k,device,R_Network08
-* R9,220,device,R
-* D1,LED,device,LED
-* U5,74HC595,74xx,74HC595
-* SW1,CFG,switches,SW_DIP_x04
-* U6,74HC595,74xx,74HC595
-* C3,0.33,device,C_Small
-* J2,J133_IN_R,conn,Conn_01x09_Male
-* D2,1N4004,device,D
-* C4,1000uF,device,CP
-* R18-R28,220,device,R
-  * J7,J138_OUT_C,conn,Conn_01x09_Male
-  * J6,J134_OUT_R,conn,Conn_01x09_Male
-  * J8,J135_OUT_R,conn,Conn_01x09_Male
-  * J9,136_OUT_C,conn,Conn_01x03_Male
+|Ref | Value | Component |
+|C1 | 0.33 | Capacitors_SMD |
+|C2 | 0.1 | Capacitors_SMD |
+|C3 | 0.33 | Capacitors_SMD |
+|C4 | 1000uF | Capacitors_THT |
+|D1 | LED | LED 0805 |
+|D2 | 1N4004 | Diodes_THT |
+|F1 | 5A SB | Fuseholder6x32_Horiz_Open_Schurter0031-8002 |
+|J1 | J137_IN_C | Molex_KK-41791-9_9x3.96mm_Straight |
+|J2 | J133_IN_R | Molex_KK-6410-09_09x2.54mm_Straight |
+|J3 | Conn_Power | Molex_KK-41791-02_02x3.96mm_Straight |
+|J4 | J137_OUT_C | Molex_KK-41791-9_9x3.96mm_Straight |
+|J5 | J133_OUT_R | Molex_KK-6410-09_09x2.54mm_Straight |
+|J6 | J134_OUT_R | Molex_KK-6410-09_09x2.54mm_Straight |
+|J7 | J138_OUT_C | Molex_KK-41791-9_9x3.96mm_Straight |
+|J8 | J135_OUT_R | Molex_KK-6410-09_09x2.54mm_Straight |
+|J9 | 136_OUT_C | Molex_KK-41791-03_03x3.96mm_Straight |
+|Q1-Q8 | 2N3904 | TO-92 |
+|Q9-Q16 | FQP27P06 | TO-220_Vertical |
+|Q17-Q24 | FQP30N06L | TO-220_Vertical |
+|R1-R8 | 1k | Resistors 0805 |
+|R9 | 220 | Resistors 0805 |
+|R10-R18 | 10k | Resistors 0805 |
+|R21-R28 | 220 | Resistors 0805 |
+|RN1 | 390 | Resistors Array SIP9 |
+|RN3 | 2k | Resistors Array SIP9 |
+|RN2,4,5,6 | 10k | Resistors Array SIP9 |
+|SW1 | CFG | SW_DIP_x4_W7.62mm_Slide |
+|U1,2 | 74LS165 | DIP-16 |
+|U3 | 5V_Regulator | TO_SOT_Packages_THT:TO-220_Vertical |  |  | |
+|U4 | arduino_nano | arduino_nano:arduino_mini |  |  | |
+|U5,6 | 74HC595 | DIP-16 |
