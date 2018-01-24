@@ -11,7 +11,7 @@ This is the BOM for PCB v1.1.
 | F1 | 5A SB | Fuseholder6x32 |
 | J1 | J137_IN_C | Molex_KK-41791-9_9x3.96mm_Straight |
 | J2 | J133_IN_R | Molex_KK-6410-09_09x2.54mm_Straight |
-| J3 | Conn_Power | Molex_KK-41791-02_02x3.96mm_Straight |
+| J3 | Conn_Power | Molex_KK-41791-02_02x3.96mm_Straight | [538-09-93-0200](https://www.mouser.ch/ProductDetail/538-09-93-0200) |
 | J4 | J137_OUT_C | Molex_KK-41791-9_9x3.96mm_Straight |
 | J5 | J133_OUT_R | Molex_KK-6410-09_09x2.54mm_Straight |
 | J6 | J134_OUT_R | Molex_KK-6410-09_09x2.54mm_Straight |
@@ -26,7 +26,7 @@ This is the BOM for PCB v1.1.
 | R10-R18 | 10k | Resistors 0805 |
 | R21-R28 | 220 | Resistors 0805 |
 | RN1 | 390 | Resistors Array SIP9 |
-| RN3 | 2k | Resistors Array SIP9 |
+| RN3 | 2k | Resistors Array SIP9 | [652-4309R-1LF-2K](https://www.mouser.ch/ProductDetail/652-4309R-1LF-2K) |
 | RN2,4,5,6 | 10k | Resistors Array SIP9 |
 | SW1 | CFG | SW_DIP_x4_W7.62mm_Slide |
 | U1,2 | 74LS165 | DIP-16 |
