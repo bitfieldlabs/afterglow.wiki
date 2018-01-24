@@ -26,5 +26,5 @@ This is the BOM for PCB v1.1.
 | SW1 |  | DIP Switch 4 Positions | [710-418117270904](https://www.mouser.ch/ProductDetail/710-418117270904) |
 | U1,2 |  | 74HC165 | [757-TC74HC165AFELF](https://www.mouser.ch/ProductDetail/757-TC74HC165AFELF) |
 | U3 |  | 5V Step down regulator | [580-OKI78SR5-1.5W36C](https://www.mouser.ch/ProductDetail/580-OKI78SR5-1.5W36C) |
-| U4 |  | arduino nano | [992-ARD-NANO30NP](https://www.mouser.ch/ProductDetail/992-ARD-NANO30NP) |
+| U4 |  | arduino nano | [992-ARD-NANO30NP](https://www.mouser.ch/ProductDetail/992-ARD-NANO30NP) [Generica](https://www.aliexpress.com/item/Freeshipping-Nano-3-0-controller-compatible-for-arduino-nano-CH340-USB-driver-NO-CABLE/32818544709.html?spm=2114.search0104.3.1.8cfb4bcrAorKM&ws_ab_test=searchweb0_0,searchweb201602_1_10065_10344_10068_10342_10343_10340_10341_10084_10617_10083_10616_10618_10615_10307_10134_10313_10059_10534_100031_10103_441_10624_442_10623_10622_10621_10620_10142,searchweb201603_25,ppcSwitch_2&algo_expid=122825c4-60a0-4b55-8694-d991fdfa0a4d-0&algo_pvid=122825c4-60a0-4b55-8694-d991fdfa0a4d&priceBeautifyAB=1)|
 | U5,6 | 74HC595 | DIP-16 | [595-SN74HC595NE4](https://www.mouser.ch/ProductDetail/595-SN74HC595NE4) |
