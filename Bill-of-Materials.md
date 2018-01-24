@@ -8,7 +8,7 @@ This is the BOM for PCB v1.1.
 | C4 | 1000uF | Capacitors_THT |
 | D1 | LED | LED 0805 |
 | D2 | 1N4004 | Diodes_THT |
-| F1 | 5A SB | Fuseholder6x32_Horiz_Open_Schurter0031-8002 |
+| F1 | 5A SB | Fuseholder6x32 |
 | J1 | J137_IN_C | Molex_KK-41791-9_9x3.96mm_Straight |
 | J2 | J133_IN_R | Molex_KK-6410-09_09x2.54mm_Straight |
 | J3 | Conn_Power | Molex_KK-41791-02_02x3.96mm_Straight |
