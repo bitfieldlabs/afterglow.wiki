@@ -2,9 +2,8 @@ This is the BOM for PCB v1.1.
 
 | Ref | Value | Component | Link |
 |-----|-------|-----------|------|
-| C1 | 0.33 | Capacitors SMD |
-| C2 | 0.1 | Capacitors SMD |
-| C3 | 0.33 | Capacitor SMD |
+| C1, C3 | 0.33uF | Capacitor SMD | [80-C0805C334K3RAUTO](https://www.mouser.ch/ProductDetail/80-C0805C334K3RAUTO) |
+| C2 | 0.1uF | Capacitors SMD |
 | C4 | 1000uF | Capacitor THT | [667-EEU-FS1V102LB](https://www.mouser.ch/ProductDetail/667-EEU-FS1V102LB) |
 | D1 | | LED 0805 |
 | D2 |  | 1N4004 |
