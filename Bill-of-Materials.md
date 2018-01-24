@@ -10,13 +10,10 @@ This is the BOM for PCB v1.1.
 | D2 | 1N4004 | Diodes_THT |
 | F1 | 5A SB | Fuseholder6x32 | [576-01000020Z](https://www.mouser.ch/ProductDetail/576-01000020Z) |
 | J1 | J137_IN_C | Molex_KK-41791-9_9x3.96mm_Straight |
-| J2 | J133_IN_R | Molex_KK-6410-09_09x2.54mm_Straight |
+| J2,J5,J6,J8 |  | Molex_KK 9 Pins 2.54mm | [512-FQP30N06](https://www.mouser.ch/ProductDetail/512-FQP30N06) |
 | J3 | Conn_Power | Molex_KK-41791-02_02x3.96mm_Straight | [538-09-93-0200](https://www.mouser.ch/ProductDetail/538-09-93-0200) |
 | J4 | J137_OUT_C | Molex_KK-41791-9_9x3.96mm_Straight |
-| J5 | J133_OUT_R | Molex_KK-6410-09_09x2.54mm_Straight |
-| J6 | J134_OUT_R | Molex_KK-6410-09_09x2.54mm_Straight |
 | J7 | J138_OUT_C | Molex_KK-41791-9_9x3.96mm_Straight |
-| J8 | J135_OUT_R | Molex_KK-6410-09_09x2.54mm_Straight |
 | J9 | 136_OUT_C | Molex_KK-41791-03_03x3.96mm_Straight |
 | Q1-Q8 | 2N3904 | TO-92 |
 | Q9-Q16 | FQP27P06 | TO-220_Vertical | [512-FQP27P06](https://www.mouser.ch/ProductDetail/512-FQP27P06) |
