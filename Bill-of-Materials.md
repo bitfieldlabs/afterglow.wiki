@@ -32,4 +32,6 @@ Additionally two cables are needed to connect J134_IN and J138_IN to the WPC Pow
 | Ref | Value | Component | Link |
 |-----|-------|-----------|------|
 | J134, J134_IN |  | Molex_KK 9 Pins 2.54mm  | |
-| J138, J138_IN |  | Molex_KK 9 Pins 3.96mm  | |
+| J138, J138_IN |  | Molex_KK 9 Pins 3.96mm  | [538-26-03-4090](https://www.mouser.ch/ProductDetail/538-26-03-4090) |
+|  |  | Trifurcon Crimp Terminals 3.96mm | [538-08-50-0189](https://www.mouser.ch/ProductDetail/538-08-50-0189) |
+|  |  | Trifurcon Crimp Terminals 2.54mm | |
