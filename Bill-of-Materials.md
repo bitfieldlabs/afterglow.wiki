@@ -6,7 +6,7 @@ This is the BOM for PCB v1.1.
 | C2 | 0.1uF | Capacitor SMD | [80-C0805C104J5RAUTO](https://www.mouser.ch/ProductDetail/80-C0805C104J5RAUTO) |
 | C4 | 1000uF | Capacitor THT | [667-EEU-FS1V102LB](https://www.mouser.ch/ProductDetail/667-EEU-FS1V102LB) |
 | D1 | | LED 0805 | [630-HSML-C170-T0000](https://www.mouser.ch/ProductDetail/630-HSML-C170-T0000) |
-| D2 |  | 1N4004 |
+| D2 |  | 1N4004 | [625-1N4004-E3-73](https://www.mouser.ch/ProductDetail/625-1N4004-E3-73) |
 | F1 | 5A SB | Fuseholder6x32 | [576-01000020Z](https://www.mouser.ch/ProductDetail/576-01000020Z) |
 | J1,J4,J7 |  | Molex_KK 9 Pins 3.96mm | [538-09-65-2098](https://www.mouser.ch/ProductDetail/538-09-65-2098) |
 | J2,J5,J6,J8 |  | Molex_KK 9 Pins 2.54mm | [538-22-27-2091](https://www.mouser.ch/ProductDetail/538-22-27-2091) |
@@ -16,9 +16,8 @@ This is the BOM for PCB v1.1.
 | Q9-Q16 |  | FQP27P06 | [512-FQP27P06](https://www.mouser.ch/ProductDetail/512-FQP27P06) |
 | Q17-Q24 |  | FQP30N06L | [512-FQP30N06](https://www.mouser.ch/ProductDetail/512-FQP30N06) |
 | R1-R8 | 1k | Resistors 0805 | [603-RC0805JR-7W1KL](https://www.mouser.ch/ProductDetail/603-RC0805JR-7W1KL) |
-| R9 | 220 | Resistors 0805 |
 | R10-R18 | 10k | Resistors 0805 | [603-RC0805JR-7W10KL](https://www.mouser.ch/ProductDetail/603-RC0805JR-7W10KL) |
-| R21-R28 | 220 | Resistors 0805 |
+| R9, R21-R28 | 220 | Resistors 0805 | [81-BLM21AG221BH1D](https://www.mouser.ch/ProductDetail/81-BLM21AG221BH1D) |
 | RN1 | 390 | Resistors Array SIP9 | [652-4609X-1LF-390](https://www.mouser.ch/ProductDetail/652-4609X-1LF-390) |
 | RN3 | 2k | Resistors Array SIP9 | [652-4309R-1LF-2K](https://www.mouser.ch/ProductDetail/652-4309R-1LF-2K) |
 | RN2,4,5,6 | 10k | Resistors Array SIP9 | [652-4609X-1LF-10K](https://www.mouser.ch/ProductDetail/652-4609X-1LF-10K) |
