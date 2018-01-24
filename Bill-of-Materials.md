@@ -16,9 +16,9 @@ This is the BOM for PCB v1.1.
 | Q1-Q8 |  | 2N3904 | [833-2N3904-AP](https://www.mouser.ch/ProductDetail/833-2N3904-AP) |
 | Q9-Q16 | FQP27P06 | TO-220_Vertical | [512-FQP27P06](https://www.mouser.ch/ProductDetail/512-FQP27P06) |
 | Q17-Q24 | FQP30N06L | TO-220_Vertical | [512-FQP30N06](https://www.mouser.ch/ProductDetail/512-FQP30N06) |
-| R1-R8 | 1k | Resistors 0805 |
+| R1-R8 | 1k | Resistors 0805 | [603-RC0805JR-7W1KL](https://www.mouser.ch/ProductDetail/603-RC0805JR-7W1KL) |
 | R9 | 220 | Resistors 0805 |
-| R10-R18 | 10k | Resistors 0805 |
+| R10-R18 | 10k | Resistors 0805 | [603-RC0805JR-7W10KL](https://www.mouser.ch/ProductDetail/603-RC0805JR-7W10KL) |
 | R21-R28 | 220 | Resistors 0805 |
 | RN1 | 390 | Resistors Array SIP9 | [652-4609X-1LF-390](https://www.mouser.ch/ProductDetail/652-4609X-1LF-390) |
 | RN3 | 2k | Resistors Array SIP9 | [652-4309R-1LF-2K](https://www.mouser.ch/ProductDetail/652-4309R-1LF-2K) |
