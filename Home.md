@@ -6,6 +6,6 @@ The brain of the board is a [Arduino nano](https://store.arduino.cc/arduino-nano
 
 The basic principle involves resampling of the original lamp matrix signals at 4kHz. This allows for PWM LED dimming with 3 bits (8 brightness steps).
 
-The resampled signal is output via serial to parallel shift registers an driven by 16 MOSFETs.
+The resampled signal is output via serial to parallel shift registers and driven by 16 MOSFETs.
 
 A [short video](https://vimeo.com/248579242) demonstrates the effect in my Whitewater pinball machine. Another video shows a [side-by-side comparison](https://vimeo.com/249306605) with the original WPC driver.
