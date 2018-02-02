@@ -8,7 +8,7 @@ It's easiest to start with the SMD components as they have a very low profile. N
 
 Some components are optional:
 1. The configuration DIP switch SW1 can be replaced by hard wires
-2. Some of the output MOLEX connectors might not be needed. Check how many connectors are used in your pinball machine.
+2. Some of the output MOLEX connectors (J133_OUT-138_OUT) might not be needed. Check how many connectors are used in your pinball machine.
 
 # Connectors
 ## WPC Connectors
