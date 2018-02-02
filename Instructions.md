@@ -6,6 +6,8 @@
 ## PCB v1.1
 It's easiest to start with the SMD components as they have a very low profile. Next all ICs can be soldered, then all remaining parts. The MOSFETs are best populated last as they are the ones with the highest profile. Also, they are quite sensitive to ESD damage.
 
+![Populated v1.1 board](https://github.com/smyp/afterglow/blob/master/docu/images/pcb_v11_poulated.jpg)
+
 Some components are optional:
 1. The configuration DIP switch SW1 can be replaced by hard wires
 2. Some of the output MOLEX connectors (J133_OUT-138_OUT) might not be needed. Check how many connectors are used in your pinball machine.
