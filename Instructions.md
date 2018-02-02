@@ -2,6 +2,14 @@
 * The current board design **does not support incascendent bulbs**! The limitations need to be investigated. **USE LEDs ONLY!**
 * When using the afterglow board, **connect all WPC connectors to the afterglow board**! Do not leave some of the connectors connected to the WPC PPD as it might cause undesired flows of current.
 
+# Assembly
+## v1.1
+It's easiest to start with the SMD components as they have a very low profile. Next all ICs can be soldered, then all remaining parts. The MOSFETs are best populated last as they are the ones with the highest profile. Also, they are quite sensitive to ESD damage.
+
+Some components are optional:
+1. The configuration DIP switch SW1 can be replaced by hard wires
+2. Some of the output MOLEX connectors might not be needed. Check how many connectors are used in your pinball machine.
+
 # Connectors
 ## WPC Connectors
 The PCB v1.1 features footprints for all 6 of the WPC lamp matrix connectors. However, most pinball machines do not use all of them, so you only need to populate the board accordingly.
