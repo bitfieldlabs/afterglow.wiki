@@ -3,7 +3,7 @@
 * When using the afterglow board, **connect all WPC connectors to the afterglow board**! Do not leave some of the connectors connected to the WPC PPD as it might cause undesired flows of current.
 
 # Assembly
-## v1.1
+## PCB v1.1
 It's easiest to start with the SMD components as they have a very low profile. Next all ICs can be soldered, then all remaining parts. The MOSFETs are best populated last as they are the ones with the highest profile. Also, they are quite sensitive to ESD damage.
 
 Some components are optional:
