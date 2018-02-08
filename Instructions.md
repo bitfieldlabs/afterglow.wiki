@@ -41,3 +41,7 @@ The board has been tested with the cheapest China LEDs which contain only a LED 
 ![Cheap china LED](https://github.com/smyp/afterglow/blob/master/docu/images/china_led.jpg)
 
 No significant flickering or other problems were observed with these. These are the LEDs featured in the [demo video](https://vimeo.com/249306605).
+
+# Pinball Machines
+The afterglow board has been reported to run successfully in following machines:
+* Whitewater with Home ROM LH6
