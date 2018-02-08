@@ -44,4 +44,4 @@ No significant flickering or other problems were observed with these. These are 
 
 # Pinball Machines
 The afterglow board has been reported to run successfully in following machines:
-* Whitewater with Home ROM LH6
+* Williams Whitewater with Home ROM LH6
