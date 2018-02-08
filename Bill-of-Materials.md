@@ -1,6 +1,6 @@
 This is the BOM for PCB v1.1.
 
-| Ref | Value | Component | Link |
+|Ref |Value |Component |Link |
 |-----|-------|-----------|------|
 | C1, C3 | 0.33uF | Capacitor SMD | [80-C0805C334K3RAUTO](https://www.mouser.ch/ProductDetail/80-C0805C334K3RAUTO) |
 | C2 | 0.1uF | Capacitor SMD | [80-C0805C104J5RAUTO](https://www.mouser.ch/ProductDetail/80-C0805C104J5RAUTO) |
