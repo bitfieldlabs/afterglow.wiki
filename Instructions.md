@@ -1,5 +1,5 @@
 # Important Notes
-* When using the afterglow board, **connect all WPC connectors to the afterglow board**! Do not leave some of the connectors connected to the WPC PPD as it might cause undesired flows of current.
+* When using the afterglow board, **connect all WPC connectors to the afterglow board**! Do not leave some of the connectors connected to the WPC PPD as it will cause undesired flows of current, damaging the input shift register.
 * The current board design **does not support incascendent bulbs**! The limitations need to be investigated. **USE LEDs ONLY!**
 
 # Assembly
