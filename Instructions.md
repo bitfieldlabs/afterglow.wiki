@@ -1,6 +1,6 @@
 # Important Notes
-* The current board design **does not support incascendent bulbs**! The limitations need to be investigated. **USE LEDs ONLY!**
 * When using the afterglow board, **connect all WPC connectors to the afterglow board**! Do not leave some of the connectors connected to the WPC PPD as it might cause undesired flows of current.
+* The current board design **does not support incascendent bulbs**! The limitations need to be investigated. **USE LEDs ONLY!**
 
 # Assembly
 ## PCB v1.1
