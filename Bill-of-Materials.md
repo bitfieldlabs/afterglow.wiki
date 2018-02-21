@@ -18,7 +18,7 @@ This is the BOM for PCB v1.1.
 | R1-R8 | 1k | Resistors 0805 | [603-RC0805JR-7W1KL](https://www.mouser.ch/ProductDetail/603-RC0805JR-7W1KL) |
 | R10-R18 | 10k | Resistors 0805 | [603-RC0805JR-7W10KL](https://www.mouser.ch/ProductDetail/603-RC0805JR-7W10KL) |
 | R9, R21-R28 | 220 | Resistors 0805 | [81-BLM21AG221BH1D](https://www.mouser.ch/ProductDetail/81-BLM21AG221BH1D) |
-| RN1 | 390 | Resistors Array SIP9 | [652-4609X-1LF-390](https://www.mouser.ch/ProductDetail/652-4609X-1LF-390) |
+| RN1 | 330 | Resistors Array SIP9 | [652-4609X-1LF-330](https://www.mouser.ch/ProductDetail/652-4609X-1LF-330) |
 | RN3 | 2k 0.2W | Resistors Array SIP9 | [652-4309R-1LF-2K](https://www.mouser.ch/ProductDetail/652-4309R-1LF-2K) |
 | RN2,4,5,6 | 10k | Resistors Array SIP9 | [652-4609X-1LF-10K](https://www.mouser.ch/ProductDetail/652-4609X-1LF-10K) |
 | SW1 |  | DIP Switch 4 Positions | [710-418117270904](https://www.mouser.ch/ProductDetail/710-418117270904) |
