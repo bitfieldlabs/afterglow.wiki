@@ -32,7 +32,7 @@ The DIP switch (SW1) is used for external configuration.
 ![Config Switch](https://github.com/smyp/afterglow/blob/master/docu/images/config_switch.png) 
 
 The current firmware uses following switch assignment:
-1. Switches 1-3 build a 3bit value _v_ defining the glow duration: _duration_=(_v_ * 50ms). Switch 1 is the LSB. Note that the switched are closed to ground, so open means HIGH. Example: Switch 1/3 open, switch 2 closed -> _v_=5 -> glow duration=250ms.
+1. Switches 2-3 build a 2bit value _v_ defining the glow duration: _duration_=(_v_ * 75ms). Switch 3 is the LSB. Example: Switch 3 open, switch 2 closed -> _v_=2 -> glow duration=2*75=150ms.
 2. Switch 4 is used to enable test mode. In test mode each lamp in the matrix is turned on one after the other.
 
 # LEDs
