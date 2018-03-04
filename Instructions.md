@@ -1,6 +1,6 @@
 # Important Notes
 * When using the afterglow board, **connect all WPC connectors to the afterglow board**! Do not leave some of the connectors connected to the WPC PPD as it will cause undesired flows of current, damaging the input shift register.
-* The current board design **does not support incascendent bulbs**! The limitations need to be investigated. **USE LEDs ONLY!**
+* Switch 1 of the configuration DIP switch is inactive on board revisions 1.0-1.3 due to an unlucky pin assignment on the arduino.
 
 # Assembly
 ## PCB v1.1
