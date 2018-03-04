@@ -46,6 +46,8 @@ No significant flickering or other problems were observed with these. These are 
 # Incandescents
 The MOSFETs on the board are powerful enough to drive incandescent bulbs too. A test with all legacy bulbs shows a power consumption of about 0.1A at 18V per bulb when it is fully driven.
 
+![Afterglow 1.0 driving incandescent lamps](https://github.com/smyp/afterglow/blob/master/docu/images/pcb_v10_inc.jpg)
+
 # Pinball Machines
 The afterglow board has been reported to run successfully in following machines:
 * Williams Whitewater with Home ROM LH6
