@@ -55,3 +55,4 @@ The MOSFETs on the board are powerful enough to drive incandescent bulbs too. A 
 The afterglow board has been reported to run successfully in following machines:
 * Williams Whitewater with Home ROM LH6
 * Indiana Jones: The pinball adventure
+* Gilligan's Island
