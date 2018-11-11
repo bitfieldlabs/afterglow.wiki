@@ -12,13 +12,16 @@
 | C3 | 1 | 0.1uF | Capacitor SMD | [80-C0805C104J5RAUTO](https://www.mouser.ch/ProductDetail/80-C0805C104J5RAUTO) |
 | D1 | 1 | | Diode 1N4004 | [625-1N4004-E3-73](https://www.mouser.ch/ProductDetail/625-1N4004-E3-73) |
 | D2-D9 | 8 | 4.7V | Zener Diode SOD-323 | |
+| U1, U2 | 2 | | 74HC165 SOIC-16 | |
 | U3 | 1 |  | LM7805 TO-220 | |
+| U5, U6 | 2 | | 74HC595 SOIC-16 | |
+| U7 | 1 | 1 | | ULN2803A SOIC-18 | |
 | F1 | 2 | 2A SB | Fuseholder6x32 | [576-01000020Z](https://www.mouser.ch/ProductDetail/576-01000020Z) |
 | J1,J4,J5,J7 | 4 | | Molex_KK 9 Pins 3.96mm | [538-09-65-2098](https://www.mouser.ch/ProductDetail/538-09-65-2098) |
 | J2,J6,J8,J8 | 4 | | Molex_KK 9 Pins 2.54mm | [538-22-27-2091](https://www.mouser.ch/ProductDetail/538-22-27-2091) |
 | J3 | 1 | | Molex_KK-41791-02_02x3.96mm_Straight | [538-09-93-0200](https://www.mouser.ch/ProductDetail/538-09-93-0200) |
 | J9 | 1 | | Molex_KK-41791-03_03x3.96mm_Straight | [538-09-52-4034](https://www.mouser.ch/ProductDetail/538-09-52-4034) |
-| SW1 |  | DIP Switch 4 Positions | [710-418117270904](https://www.mouser.ch/ProductDetail/710-418117270904)|
+| SW1 | 1 | | DIP Switch 4 Positions | [710-418117270904](https://www.mouser.ch/ProductDetail/710-418117270904)|
 | A1 | 1 | | Arduino nano | [992-ARD-NANO30NP](https://www.mouser.ch/ProductDetail/992-ARD-NANO30NP) or [Generica](https://www.aliexpress.com/item/Freeshipping-Nano-3-0-controller-compatible-for-arduino-nano-CH340-USB-driver-NO-CABLE/32818544709.html?spm=2114.search0104.3.1.8cfb4bcrAorKM&ws_ab_test=searchweb0_0,searchweb201602_1_10065_10344_10068_10342_10343_10340_10341_10084_10617_10083_10616_10618_10615_10307_10134_10313_10059_10534_100031_10103_441_10624_442_10623_10622_10621_10620_10142,searchweb201603_25,ppcSwitch_2&algo_expid=122825c4-60a0-4b55-8694-d991fdfa0a4d-0&algo_pvid=122825c4-60a0-4b55-8694-d991fdfa0a4d&priceBeautifyAB=1)|
 
 # Cables
