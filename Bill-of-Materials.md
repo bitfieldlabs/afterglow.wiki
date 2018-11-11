@@ -11,10 +11,10 @@
 |C2, C4 | 2| 0.33uF | Capacitor SMD | [80-C0805C334K3RAUTO](https://www.mouser.ch/ProductDetail/80-C0805C334K3RAUTO) |
 | C3 | 1 | 0.1uF | Capacitor SMD | [80-C0805C104J5RAUTO](https://www.mouser.ch/ProductDetail/80-C0805C104J5RAUTO) |
 | D1 | 1 | | Diode 1N4004 | [625-1N4004-E3-73](https://www.mouser.ch/ProductDetail/625-1N4004-E3-73) |
-| D2-D9 | 8 | 4.7V | Zener Diode SOD-323 | |
-| U1, U2 | 2 | | 74HC165 SOIC-16 | |
-| U3 | 1 |  | LM7805 TO-220 | |
-| U5, U6 | 2 | | 74HC595 SOIC-16 | |
+| D2-D9 | 8 | 4.7V | Zener Diode SOD-323 | [610-CMDZ5230B](https://www.mouser.ch/ProductDetail/610-CMDZ5230B) |
+| U1, U2 | 2 | | 74HC165 SOIC-16 | [771-74HC165D-T](https://www.mouser.ch/ProductDetail/771-74HC165D-T) |
+| U3 | 1 |  | LM7805 TO-220 | [595-ULN2803ADWR](https://www.mouser.ch/ProductDetail/595-ULN2803ADWR) |
+| U5, U6 | 2 | | 74HC595 SOIC-16 | [771-74HC595D-T](https://www.mouser.ch/ProductDetail/771-74HC595D-T) |
 | U7 | 1 | | ULN2803A SOIC-18 | | 
 |Q1-Q8 | 8 | | IRFR9024NTRPBF TO-252-2 | |
 |Q9-Q16 | 8 | | IRLR024NTRPBF TO-252-2 | |
