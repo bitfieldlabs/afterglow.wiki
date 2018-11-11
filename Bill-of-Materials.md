@@ -1,5 +1,9 @@
 # v1.3
-Working on that...
+|Ref |Quantity |Value |Component |Link |
+|-----|-------|-----------|------|
+|R13,R9,R10,R11,R12,R14,R15,R16,R25,R27,R28,R29,R30,R31,R32,R33,R34,R44,R46,R48,R50,R52,R54,R56,R58,R59,R60,R61,R62,R63,R64,R65,R66 | 33 | 10k | Resistor SMD 805 | |
+|C1, C4 | 2| 0.33uF | Capacitor SMD | [80-C0805C334K3RAUTO](https://www.mouser.ch/ProductDetail/80-C0805C334K3RAUTO) |
+
 
 # Cables
 Additionally two cables are needed to connect J134_IN and J138_IN to the WPC Power Driver Board:
