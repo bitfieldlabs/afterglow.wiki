@@ -4,14 +4,18 @@
 |-----|---------|-------|-----------|------|
 |R9-R16, R25, R27-R34, R44, R46, R48, R50, R52, R54, R56, R58-R66 | 33 | 10k | Resistor SMD 805 | |
 |R1-R8, R17, R18, R21-R24, R19, R20 | 16 | 1k | Resistor SMD 805 | |
+|R26 | 1 | 0.22 | Resistor SMD 2512 | |
 |C2, C4 | 2| 0.33uF | Capacitor SMD | [80-C0805C334K3RAUTO](https://www.mouser.ch/ProductDetail/80-C0805C334K3RAUTO) |
 | C1 | 1 | 1000uF | Capacitor THT | [667-EEU-FS1V102LB](https://www.mouser.ch/ProductDetail/667-EEU-FS1V102LB) |
 | D1 | 1 | | Diode 1N4004 | [625-1N4004-E3-73](https://www.mouser.ch/ProductDetail/625-1N4004-E3-73) |
+| U3 | 1 |  | LM7805 TO-220 | |
 | F1 | 2 | 2A SB | Fuseholder6x32 | [576-01000020Z](https://www.mouser.ch/ProductDetail/576-01000020Z) |
 | J1,J4,J5,J7 | 4 | | Molex_KK 9 Pins 3.96mm | [538-09-65-2098](https://www.mouser.ch/ProductDetail/538-09-65-2098) |
 | J2,J6,J8,J8 | 4 | | Molex_KK 9 Pins 2.54mm | [538-22-27-2091](https://www.mouser.ch/ProductDetail/538-22-27-2091) |
 | J3 | 1 | | Molex_KK-41791-02_02x3.96mm_Straight | [538-09-93-0200](https://www.mouser.ch/ProductDetail/538-09-93-0200) |
 | J9 | 1 | | Molex_KK-41791-03_03x3.96mm_Straight | [538-09-52-4034](https://www.mouser.ch/ProductDetail/538-09-52-4034) |
+| 
+| A1 | 1 | | Arduino nano | [992-ARD-NANO30NP](https://www.mouser.ch/ProductDetail/992-ARD-NANO30NP) or [Generica](https://www.aliexpress.com/item/Freeshipping-Nano-3-0-controller-compatible-for-arduino-nano-CH340-USB-driver-NO-CABLE/32818544709.html?spm=2114.search0104.3.1.8cfb4bcrAorKM&ws_ab_test=searchweb0_0,searchweb201602_1_10065_10344_10068_10342_10343_10340_10341_10084_10617_10083_10616_10618_10615_10307_10134_10313_10059_10534_100031_10103_441_10624_442_10623_10622_10621_10620_10142,searchweb201603_25,ppcSwitch_2&algo_expid=122825c4-60a0-4b55-8694-d991fdfa0a4d-0&algo_pvid=122825c4-60a0-4b55-8694-d991fdfa0a4d&priceBeautifyAB=1)|
 
 # Cables
 Additionally two cables are needed to connect J134_IN and J138_IN to the WPC Power Driver Board:
