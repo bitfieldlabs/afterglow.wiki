@@ -2,7 +2,7 @@
 
 |Ref |Quantity |Value |Component |Link |
 |-----|---------|-------|-----------|------|
-|R9-R16,R25,R27-R34,R44,R46,R48,R50,R52,R54,R56,R58-R66 | 33 | 10k | Resistor SMD 805 | |
+|R9-R16, R25, R27-R34, R44, R46, R48, R50, R52, R54, R56,R58-R66 | 33 | 10k | Resistor SMD 805 | |
 |C1, C4 | 2| 0.33uF | Capacitor SMD | [80-C0805C334K3RAUTO](https://www.mouser.ch/ProductDetail/80-C0805C334K3RAUTO) |
 
 
