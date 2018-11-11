@@ -2,9 +2,16 @@
 
 |Ref |Quantity |Value |Component |Link |
 |-----|---------|-------|-----------|------|
-|R9-R16, R25, R27-R34, R44, R46, R48, R50, R52, R54, R56,R58-R66 | 33 | 10k | Resistor SMD 805 | |
-|C1, C4 | 2| 0.33uF | Capacitor SMD | [80-C0805C334K3RAUTO](https://www.mouser.ch/ProductDetail/80-C0805C334K3RAUTO) |
-
+|R9-R16, R25, R27-R34, R44, R46, R48, R50, R52, R54, R56, R58-R66 | 33 | 10k | Resistor SMD 805 | |
+|R1-R8, R17, R18, R21-R24, R19, R20 | 16 | 1k | Resistor SMD 805 | |
+|C2, C4 | 2| 0.33uF | Capacitor SMD | [80-C0805C334K3RAUTO](https://www.mouser.ch/ProductDetail/80-C0805C334K3RAUTO) |
+| C1 | 1 | 1000uF | Capacitor THT | [667-EEU-FS1V102LB](https://www.mouser.ch/ProductDetail/667-EEU-FS1V102LB) |
+| D1 | 1 | | Diode 1N4004 | [625-1N4004-E3-73](https://www.mouser.ch/ProductDetail/625-1N4004-E3-73) |
+| F1 | 2 | 2A SB | Fuseholder6x32 | [576-01000020Z](https://www.mouser.ch/ProductDetail/576-01000020Z) |
+| J1,J4,J5,J7 | 4 | | Molex_KK 9 Pins 3.96mm | [538-09-65-2098](https://www.mouser.ch/ProductDetail/538-09-65-2098) |
+| J2,J6,J8,J8 | 4 | | Molex_KK 9 Pins 2.54mm | [538-22-27-2091](https://www.mouser.ch/ProductDetail/538-22-27-2091) |
+| J3 | 1 | | Molex_KK-41791-02_02x3.96mm_Straight | [538-09-93-0200](https://www.mouser.ch/ProductDetail/538-09-93-0200) |
+| J9 | 1 | | Molex_KK-41791-03_03x3.96mm_Straight | [538-09-52-4034](https://www.mouser.ch/ProductDetail/538-09-52-4034) |
 
 # Cables
 Additionally two cables are needed to connect J134_IN and J138_IN to the WPC Power Driver Board:
