@@ -18,7 +18,7 @@
 | U7 | 1 | | ULN2803A SOIC-18 | [595-ULN2803ADWR](https://www.mouser.ch/ProductDetail/595-ULN2803ADWR) | 
 |Q1-Q8 | 8 | | IRFR9024NTRPBF TO-252-2 | [942-IRFR9024NTRPBF](https://www.mouser.ch/ProductDetail/942-IRFR9024NTRPBF) |
 |Q9-Q16 | 8 | | IRLR024NTRPBF TO-252-2 | [942-IRLR024NTRPBF](https://www.mouser.ch/ProductDetail/942-IRLR024NTRPBF) |
-| F1 | 2 | 2A SB | Fuseholder6x32 | [576-01000020Z](https://www.mouser.ch/ProductDetail/576-01000020Z) |
+| F1 | 2 | 2A SB | Fuseholder6x32 | [693-0751.0062](https://www.mouser.ch/ProductDetail/693-0751.0062) |
 | J1,J4,J5,J7 | 4 | | Molex_KK 9 Pins 3.96mm | [538-09-65-2098](https://www.mouser.ch/ProductDetail/538-09-65-2098) |
 | J2,J6,J8,J8 | 4 | | Molex_KK 9 Pins 2.54mm | [538-22-27-2091](https://www.mouser.ch/ProductDetail/538-22-27-2091) |
 | J3 | 1 | | Molex_KK-41791-02_02x3.96mm_Straight | [538-09-93-0200](https://www.mouser.ch/ProductDetail/538-09-93-0200) |
