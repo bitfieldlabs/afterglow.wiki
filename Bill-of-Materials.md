@@ -2,12 +2,16 @@
 
 |Ref |Quantity |Value |Component |Link |
 |-----|---------|-------|-----------|------|
-|R9-R16, R25, R27-R34, R44, R46, R48, R50, R52, R54, R56, R58-R66 | 33 | 10k | Resistor SMD 805 | |
 |R1-R8, R17, R18, R21-R24, R19, R20 | 16 | 1k | Resistor SMD 805 | |
+|R35-R42 | 8 | 2k | Resistor SMD 805 | |
+|R43, R45, R47, R49, R51, R53, R55, R57 | 8 | 220 | Resistor SMD 805 | |
+|R9-R16, R25, R27-R34, R44, R46, R48, R50, R52, R54, R56, R58-R66 | 33 | 10k | Resistor SMD 805 | |
 |R26 | 1 | 0.22 | Resistor SMD 2512 | |
-|C2, C4 | 2| 0.33uF | Capacitor SMD | [80-C0805C334K3RAUTO](https://www.mouser.ch/ProductDetail/80-C0805C334K3RAUTO) |
 | C1 | 1 | 1000uF | Capacitor THT | [667-EEU-FS1V102LB](https://www.mouser.ch/ProductDetail/667-EEU-FS1V102LB) |
+|C2, C4 | 2| 0.33uF | Capacitor SMD | [80-C0805C334K3RAUTO](https://www.mouser.ch/ProductDetail/80-C0805C334K3RAUTO) |
+| C3 | 1 | 0.1uF | Capacitor SMD | [80-C0805C104J5RAUTO](https://www.mouser.ch/ProductDetail/80-C0805C104J5RAUTO) |
 | D1 | 1 | | Diode 1N4004 | [625-1N4004-E3-73](https://www.mouser.ch/ProductDetail/625-1N4004-E3-73) |
+| D2-D9 | 8 | 4.7V | Zener Diode SOD-323 | |
 | U3 | 1 |  | LM7805 TO-220 | |
 | F1 | 2 | 2A SB | Fuseholder6x32 | [576-01000020Z](https://www.mouser.ch/ProductDetail/576-01000020Z) |
 | J1,J4,J5,J7 | 4 | | Molex_KK 9 Pins 3.96mm | [538-09-65-2098](https://www.mouser.ch/ProductDetail/538-09-65-2098) |
