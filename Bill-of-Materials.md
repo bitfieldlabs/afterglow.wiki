@@ -6,18 +6,18 @@
 |R35-R42 | 8 | 2k | Resistor SMD 805 | |
 |R43, R45, R47, R49, R51, R53, R55, R57 | 8 | 220 | Resistor SMD 805 | |
 |R9-R16, R25, R27-R34, R44, R46, R48, R50, R52, R54, R56, R58-R66 | 33 | 10k | Resistor SMD 805 | |
-|R26 | 1 | 0.22 | Resistor SMD 2512 | |
+|R26 | 1 | 0.22 | Resistor SMD 2512 | [756-LRMAP2512R20FT4][https://www.mouser.ch/ProductDetail/756-LRMAP2512R20FT4] |
 | C1 | 1 | 1000uF | Capacitor THT | [667-EEU-FS1V102LB](https://www.mouser.ch/ProductDetail/667-EEU-FS1V102LB) |
 |C2, C4 | 2| 0.33uF | Capacitor SMD | [80-C0805C334K3RAUTO](https://www.mouser.ch/ProductDetail/80-C0805C334K3RAUTO) |
 | C3 | 1 | 0.1uF | Capacitor SMD | [80-C0805C104J5RAUTO](https://www.mouser.ch/ProductDetail/80-C0805C104J5RAUTO) |
 | D1 | 1 | | Diode 1N4004 | [625-1N4004-E3-73](https://www.mouser.ch/ProductDetail/625-1N4004-E3-73) |
 | D2-D9 | 8 | 4.7V | Zener Diode SOD-323 | [610-CMDZ5230B](https://www.mouser.ch/ProductDetail/610-CMDZ5230B) |
 | U1, U2 | 2 | | 74HC165 SOIC-16 | [771-74HC165D-T](https://www.mouser.ch/ProductDetail/771-74HC165D-T) |
-| U3 | 1 |  | LM7805 TO-220 | [595-ULN2803ADWR](https://www.mouser.ch/ProductDetail/595-ULN2803ADWR) |
+| U3 | 1 |  | LM7805 TO-220 | [511-L7805CV](https://www.mouser.ch/ProductDetail/511-L7805CV) |
 | U5, U6 | 2 | | 74HC595 SOIC-16 | [771-74HC595D-T](https://www.mouser.ch/ProductDetail/771-74HC595D-T) |
-| U7 | 1 | | ULN2803A SOIC-18 | | 
-|Q1-Q8 | 8 | | IRFR9024NTRPBF TO-252-2 | |
-|Q9-Q16 | 8 | | IRLR024NTRPBF TO-252-2 | |
+| U7 | 1 | | ULN2803A SOIC-18 | [595-ULN2803ADWR](https://www.mouser.ch/ProductDetail/595-ULN2803ADWR) | 
+|Q1-Q8 | 8 | | IRFR9024NTRPBF TO-252-2 | [942-IRFR9024NTRPBF](https://www.mouser.ch/ProductDetail/942-IRFR9024NTRPBF) |
+|Q9-Q16 | 8 | | IRLR024NTRPBF TO-252-2 | [942-IRLR024NTRPBF](https://www.mouser.ch/ProductDetail/942-IRLR024NTRPBF) |
 | F1 | 2 | 2A SB | Fuseholder6x32 | [576-01000020Z](https://www.mouser.ch/ProductDetail/576-01000020Z) |
 | J1,J4,J5,J7 | 4 | | Molex_KK 9 Pins 3.96mm | [538-09-65-2098](https://www.mouser.ch/ProductDetail/538-09-65-2098) |
 | J2,J6,J8,J8 | 4 | | Molex_KK 9 Pins 2.54mm | [538-22-27-2091](https://www.mouser.ch/ProductDetail/538-22-27-2091) |
