@@ -1,3 +1,8 @@
+# v1.3
+Working on that...
+
+# v1.1
+
 This is the BOM for PCB v1.1.
 
 |Ref |Value |Component |Link |
