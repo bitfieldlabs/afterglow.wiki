@@ -6,7 +6,7 @@
 |R35-R42 | 8 | 2k | Resistor SMD 805 | |
 |R43, R45, R47, R49, R51, R53, R55, R57 | 8 | 220 | Resistor SMD 805 | |
 |R9-R16, R25, R27-R34, R44, R46, R48, R50, R52, R54, R56, R58-R66 | 33 | 10k | Resistor SMD 805 | |
-|R26 | 1 | 0.22 | Resistor SMD 2512 | [756-LRMAP2512R20FT4][https://www.mouser.ch/ProductDetail/756-LRMAP2512R20FT4] |
+|R26 | 1 | 0.22 | Resistor SMD 2512 | [756-LRMAP2512R20FT4](https://www.mouser.ch/ProductDetail/756-LRMAP2512R20FT4) |
 | C1 | 1 | 1000uF | Capacitor THT | [667-EEU-FS1V102LB](https://www.mouser.ch/ProductDetail/667-EEU-FS1V102LB) |
 |C2, C4 | 2| 0.33uF | Capacitor SMD | [80-C0805C334K3RAUTO](https://www.mouser.ch/ProductDetail/80-C0805C334K3RAUTO) |
 | C3 | 1 | 0.1uF | Capacitor SMD | [80-C0805C104J5RAUTO](https://www.mouser.ch/ProductDetail/80-C0805C104J5RAUTO) |
