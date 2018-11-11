@@ -15,7 +15,9 @@
 | U1, U2 | 2 | | 74HC165 SOIC-16 | |
 | U3 | 1 |  | LM7805 TO-220 | |
 | U5, U6 | 2 | | 74HC595 SOIC-16 | |
-| U7 | 1 | | ULN2803A SOIC-18 | |
+| U7 | 1 | | ULN2803A SOIC-18 | | 
+|Q1-Q8 | 8 | | IRFR9024NTRPBF TO-252-2 | |
+|Q9-Q16 | 8 | | IRLR024NTRPBF TO-252-2 | |
 | F1 | 2 | 2A SB | Fuseholder6x32 | [576-01000020Z](https://www.mouser.ch/ProductDetail/576-01000020Z) |
 | J1,J4,J5,J7 | 4 | | Molex_KK 9 Pins 3.96mm | [538-09-65-2098](https://www.mouser.ch/ProductDetail/538-09-65-2098) |
 | J2,J6,J8,J8 | 4 | | Molex_KK 9 Pins 2.54mm | [538-22-27-2091](https://www.mouser.ch/ProductDetail/538-22-27-2091) |
