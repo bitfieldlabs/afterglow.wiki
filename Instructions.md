@@ -6,6 +6,7 @@
 # Assembly
 ## PCB v1.3
 
+![Populated v1.3 board](https://github.com/smyp/afterglow/blob/master/docu/images/pcb_v13_populated.jpg)
 
 ## PCB v1.1
 It's easiest to start with the SMD components as they have a very low profile. Next all ICs can be soldered, then all remaining parts. The MOSFETs are best populated last as they are the ones with the highest profile. Also, they are quite sensitive to ESD damage.
