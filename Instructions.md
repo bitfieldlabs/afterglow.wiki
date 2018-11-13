@@ -5,6 +5,10 @@
 
 # Assembly
 ## PCB v1.3
+Some tips for the assembly:
+* Populate all SMD parts first, solder the connectors last
+* Be careful when handling the MOSFETs, they are very sensitive to ESD damage
+* Use pin header sockets for the Arduino - it would be very difficult to desolder it in case of problems
 
 ![Populated v1.3 board](https://github.com/smyp/afterglow/blob/master/docu/images/pcb_v13_populated.jpg)
 
