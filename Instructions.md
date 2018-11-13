@@ -1,8 +1,12 @@
 # Important Notes
+* Current board version is **v1.3**. Older revisions may have some limitations. Check the [board revisions](https://github.com/smyp/afterglow/wiki/Board-Revisions) page.
 * When using the afterglow board, **connect all WPC connectors to the afterglow board**! Do not leave some of the connectors connected to the WPC PPD as it will cause undesired flows of current, damaging the input shift register.
 * Switch 1 of the configuration DIP switch is inactive on board revisions 1.0-1.2 due to an unlucky pin assignment on the arduino.
 
 # Assembly
+## PCB v1.3
+
+
 ## PCB v1.1
 It's easiest to start with the SMD components as they have a very low profile. Next all ICs can be soldered, then all remaining parts. The MOSFETs are best populated last as they are the ones with the highest profile. Also, they are quite sensitive to ESD damage.
 
