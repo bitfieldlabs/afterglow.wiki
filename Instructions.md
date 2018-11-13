@@ -43,7 +43,7 @@ The DIP switch (SW1) is used for external configuration.
 ![Config Switch](https://github.com/smyp/afterglow/blob/master/docu/images/config_switch.png) 
 
 The current firmware uses following switch assignment:
-1. Switch 4 is used to enable test mode. In test mode each lamp in the matrix is turned on one after the other.
+1. Switch 4 is used to enable test mode. In test mode some pattern is replayed.
 
 # LEDs
 The board has been tested with the cheapest China LEDs which contain only a LED plus a resistor.
