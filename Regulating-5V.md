@@ -14,3 +14,8 @@ You can read here how to [build your own ISP](https://www.arduino.cc/en/Tutorial
 I have fused the Arduino with following _avrdude_ command:
 
 `avrdude -v -V -patmega328p -cavrisp -b19200 -P/dev/ttyUSB0 -D -F -Uefuse:w:0xfc:m`
+
+## Using a DC/DC Converter
+More sophisticated DC/DC converters can be used. They often provide undervoltage shutdown and additional nice features like short detection.
+
+Although I have not measured it, I have not experienced Arduino problems with boards using [this regulator](https://www.mouser.ch/ProductDetail/580-OKI78SR5-1.5W36C).
