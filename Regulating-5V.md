@@ -3,7 +3,7 @@ The 5V is used for the input and control side of the board. It powers the Arduin
 Some options are noted here.
 
 ## Using a cheap LM7805 Regulator
-It is possible to use a simple LM7805 regulator to obtain 5V from the input voltage. These regulators bypass the voltage if it drops below the minimum input level. I.e. if the input voltage slowly drops to 0V when the machine is turned off, the 5V will also start to slowly once the input drops below 6-7V.
+It is possible to use a simple LM7805 regulator to obtain 5V from the input voltage. These regulators bypass the voltage if it drops below the minimum input level. I.e. if the input voltage slowly drops to 0V when the machine is turned off, the 5V will also slowly drop once the input drops below 6-7V.
 
 ![Voltage Drop](https://github.com/smyp/afterglow/blob/master/scopes/AG_SMD/creature_voltage_stop.png)
 
