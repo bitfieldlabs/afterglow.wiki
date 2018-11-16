@@ -20,5 +20,5 @@ More sophisticated DC/DC converters can be used. They often provide undervoltage
 
 Although I have not measured it, I have not experienced Arduino problems with boards using [this regulator](https://www.mouser.ch/ProductDetail/580-OKI78SR5-1.5W36C).
 
-# Using a Voltage Detector
+## Using a Voltage Detector
 There are plenty of simple 3pin voltage detectors available. The schematic and PCB could be extended to use such a device that will put the Arduino into reset when the necessary voltage is not supplied. This is the same as the Arduino does, just externally.
