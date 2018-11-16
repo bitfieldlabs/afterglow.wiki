@@ -11,7 +11,7 @@ The Arduino doesn't like this. When operated at the critical levels around ~2.7V
 
 The solution is to change the brown out detection level of the Arduino from the default 2.7V to 4.3V. This will put the Arduino into reset as soon as the input voltage drops below 4.3V. The Arduino will be safe this way. However, fusing the Arduino requires physical pogrammer access as the fuses cannot be changed through the Arduino bootloader.
 
-You can read here how to [build your own ISP](https://www.arduino.cc/en/Tutorial/ArduinoISP). To configure the brown out detection level (BODLEVEL) to 4.3V you need to change the extended fuse to 0xfc. Ssee a [fuse calculator](http://www.engbedded.com/fusecalc) for details, the Arduino nano is powered by the Atmega 328p.
+You can read here how to [build your own ISP](https://www.arduino.cc/en/Tutorial/ArduinoISP). To configure the brown out detection level (BODLEVEL) to 4.3V you need to change the extended fuse to 0xfc. See a [fuse calculator](http://www.engbedded.com/fusecalc) for details, the Arduino nano is powered by the Atmega 328p.
 
 I have fused the Arduino with following _avrdude_ command:
 
