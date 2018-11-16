@@ -12,4 +12,5 @@ The solution is to change the brown out detection level of the Arduino from the 
 You can read here how to [build your own ISP](https://www.arduino.cc/en/Tutorial/ArduinoISP). To configure the brown out detection level (BODLEVEL) to 4.3V you need to change the extended fuse to 0xfc. Ssee a [fuse calculator](http://www.engbedded.com/fusecalc) for details, the Arduino nano is powered by the Atmega 328p.
 
 I have fused the Arduino with following _avrdude_ command:
+
 `avrdude -v -V -patmega328p -cavrisp -b19200 -P/dev/ttyUSB0 -D -F -Uefuse:w:0xfc:m`
