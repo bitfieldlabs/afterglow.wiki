@@ -2,6 +2,7 @@
 * Current board version is **v1.3**. Older revisions may have some limitations. Check the [board revisions](https://github.com/smyp/afterglow/wiki/Board-Revisions) page.
 * When using the afterglow board, **connect all WPC connectors to the afterglow board**! Do not leave some of the connectors connected to the WPC PPD as it will cause undesired flows of current, damaging the input shift register.
 * Switch 1 of the configuration DIP switch is inactive on board revisions 1.0-1.2 due to an unlucky pin assignment on the arduino.
+* Regulating the input 18V to 5V requires some care. Please read the 5V page and choose a solution for your board.
 
 # Assembly
 ## PCB v1.3
