@@ -9,7 +9,7 @@ It is possible to use a [simple LM7805](https://en.wikipedia.org/wiki/78xx) regu
 
 The Arduino doesn't like this. When operated at the critical levels around ~2.7V, it may behave in an unpredicted way and may (and will!) even corrupt its own memory, both flash and EEPROM. This will lead to a malfunctioning board!
 
-Here is an excerpt from the ATmega 328p datasheet (section 26.2.3, Preventing Flash Corruption):
+Here is an excerpt from the [ATmega 328p datasheet](http://ww1.microchip.com/downloads/en/DeviceDoc/ATmega48A-PA-88A-PA-168A-PA-328-P-DS-DS40002061A.pdf) (section 26.2.3, Preventing Flash Corruption):
 > Flash corruption can easily be avoided by following these design recommendations (one is sufficient):
 > 1. Keep the AVR RESET active (low) during periods of in sufficient power supply voltage. This can be done 
 by enabling the internal Brown-out Detector (BOD) if the operating voltage matches the detection level. If 
