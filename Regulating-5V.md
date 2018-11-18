@@ -33,3 +33,5 @@ Although I have not measured it, I have not experienced Arduino problems with bo
 
 ## Using a Voltage Detector
 There are plenty of simple 3pin voltage detectors available. The schematic and PCB could be extended to use such a device that will put the Arduino into reset when the necessary voltage is not supplied. This is the same as the Arduino does, just externally.
+
+[Example regulator](https://www.mouser.ch/datasheet/2/268/21434g-1180084.pdf).
