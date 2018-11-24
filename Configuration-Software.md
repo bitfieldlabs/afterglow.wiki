@@ -4,7 +4,7 @@
 * Linux Version 0.3: [Download](https://github.com/smyp/afterglow/raw/master/afterglow_config/binaries/linux/afterglow_config_linux-0.3.zip)
 * Windows Version 0.3: [Download](https://github.com/smyp/afterglow/raw/master/afterglow_config/binaries/win/afterglow_config_win-0.3.zip)
 
-## Installation
+## <img src="https://github.com/KDE/breeze-icons/blob/master/icons/status/22/install.svg" width="32"> Installation
 Download from above, unzip and have fun!
 
 ## Features
