@@ -14,4 +14,4 @@ The Afterglow configuration software allows for
 * Reverting to default configuration
 * Arduino firmware update
 
-## Usage
+## <img src="https://github.com/KDE/breeze-icons/blob/master/icons/apps/32/accessories-text-editor.svg" width="32"> Usage
