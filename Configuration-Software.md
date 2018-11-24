@@ -7,7 +7,7 @@
 ## <img src="https://github.com/KDE/breeze-icons/blob/master/icons/status/22/install.svg" width="32"> Installation
 Download from above, unzip and have fun!
 
-## Features
+## <img src="https://github.com/KDE/breeze-icons/blob/master/icons/status/22/dropboxstatus-logo.svg" width="32"> Features
 The Afterglow configuration software allows for
 * Configuration of glow duration for each individual lamp
 * Configuration of maximum brightness for each individual lamp
