@@ -1,6 +1,6 @@
 # Afterglow Configuration Software
 
-## ![](https://github.com/KDE/breeze-icons/blob/master/icons/actions/16/edit-download.svg){:width="64px"} Download
+## <img src="https://github.com/KDE/breeze-icons/blob/master/icons/actions/16/edit-download.svg" width="64">Download
 * Linux Version 0.3: [Download](https://github.com/smyp/afterglow/raw/master/afterglow_config/binaries/linux/afterglow_config_linux-0.3.zip)
 * Windows Version 0.3: [Download](https://github.com/smyp/afterglow/raw/master/afterglow_config/binaries/win/afterglow_config_win-0.3.zip)
 
