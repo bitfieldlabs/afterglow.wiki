@@ -1,7 +1,7 @@
 # Afterglow Configuration Software
 
 ## <img src="https://github.com/KDE/breeze-icons/blob/master/icons/actions/16/edit-download.svg" width="32"> Download
-* Linux Version 0.3: [Download](https://github.com/smyp/afterglow/raw/master/afterglow_config/binaries/linux/afterglow_config_linux-0.3.zip)
+* <img src="https://upload.wikimedia.org/wikipedia/commons/9/95/Tux-icon-mono.svg" width="32"> Linux Version 0.3: [Download](https://github.com/smyp/afterglow/raw/master/afterglow_config/binaries/linux/afterglow_config_linux-0.3.zip)
 * Windows Version 0.3: [Download](https://github.com/smyp/afterglow/raw/master/afterglow_config/binaries/win/afterglow_config_win-0.3.zip)
 
 ## <img src="https://github.com/KDE/breeze-icons/blob/master/icons/status/22/install.svg" width="32"> Installation
