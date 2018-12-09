@@ -26,6 +26,10 @@ I have fused the Arduino with following _avrdude_ command:
 
 `avrdude -v -V -patmega328p -cavrisp -b19200 -P/dev/ttyUSB0 -D -F -Uefuse:w:0xfc:m`
 
+The fuses can be read like this:
+
+`avrdude -v -V -patmega328p -cavrisp -b19200 -P/dev/ttyUSB0 -D -F -Uefuse:r:-:i`
+
 ## Using a DC/DC Converter
 More sophisticated DC/DC converters can be used. They often provide undervoltage shutdown and additional nice features like short detection.
 
