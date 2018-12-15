@@ -49,7 +49,7 @@ The DIP switch (SW1) is used for external configuration.
 ![Config Switch](https://github.com/smyp/afterglow/blob/master/docu/images/config_switch.jpg) 
 
 The current firmware uses following switch assignment:
-1. Switch 1 is used to enable test mode. In test mode some patterns are played in a loop.
+1. Switch 1 is used to enable test mode. In test mode some test patterns are played in a loop.
 2. Switch 2 is used to enable replay mode. If test mode is enabled (switch 1), turning switch 2 on will activate the replay of the recorded pattern. Note: The replay feature must be compiled into the firmware binary, otherwise this switch has no effect.
 
 
