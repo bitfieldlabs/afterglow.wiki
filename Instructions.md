@@ -83,7 +83,7 @@ The MOSFETs on the board are powerful enough to drive incandescent bulbs too. A 
 # Pinball Machines
 The afterglow board has been reported to run successfully in following machines:
 * WPC89
-** Williams Whitewater with Home ROM LH6
-** Creature from the Black Lagoon
-** Indiana Jones: The pinball adventure
-* Gilligan's Island
+  * Williams Whitewater with Home ROM LH6
+  * Creature from the Black Lagoon
+  * Indiana Jones: The pinball adventure
+  * Gilligan's Island
