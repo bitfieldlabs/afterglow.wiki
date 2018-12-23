@@ -45,7 +45,9 @@ The Afterglow board needs to be connected to the WPC Power Driver Board with the
 ## Mounting
 The easiest location to mount the Afterglow Board is at the bottom of the backbox. This avoids having extensions for the lamp connectors.
 
-
+![Populated v1.1 board](https://github.com/smyp/afterglow/blob/master/docu/images/ag_v13_mounting.jpg)
+![Populated v1.1 board](https://github.com/smyp/afterglow/blob/master/docu/images/ag_v13_mounting_2.jpg)
+![Populated v1.1 board](https://github.com/smyp/afterglow/blob/master/docu/images/ag_v13_mounting_3.jpg)
 
 # Fuse
 
