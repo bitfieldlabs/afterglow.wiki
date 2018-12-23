@@ -11,3 +11,5 @@ The resampled signal is output via serial to parallel shift registers and driven
 A [short video](https://vimeo.com/248579242) demonstrates the effect in my Whitewater pinball machine. Another video shows a [side-by-side comparison](https://vimeo.com/249306605) with the original WPC driver.
 
 ![Populated v1.1 PCB](https://github.com/smyp/afterglow/blob/master/docu/images/pcb_v11_poulated.jpg)
+
+**Check the [Instructions](https://github.com/smyp/afterglow/wiki/Instructions) to install your Afterglow board!**
