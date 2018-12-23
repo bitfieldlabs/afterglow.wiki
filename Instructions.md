@@ -52,7 +52,9 @@ The easiest location to mount the Afterglow Board is at the bottom of the backbo
 I propose to use a 250V 2A slow fuse. 
 
 # Firmware Upload
-The Arduino firmware can be uploaded with the [Arduino IDE](https://www.arduino.cc/en/Main/Software). You need to connect the Arduino on the afterglow board with your PC via a mini USB cable. Use the [newest sketch](https://github.com/smyp/afterglow/blob/master/afterglow_arduino/afterglow_arduino.ino) from the repository.
+The firmware of the Arduino can be uploaded with the [Afterglow Configuration Tool](https://github.com/smyp/afterglow/wiki/Configuration-Software). It automatically fetches the latest revision from the repository.
+
+Alternatively, the Arduino firmware can be uploaded with the [Arduino IDE](https://www.arduino.cc/en/Main/Software). You need to connect the Arduino on the afterglow board with your PC via a mini USB cable. Use the [newest sketch](https://github.com/smyp/afterglow/blob/master/afterglow_arduino/afterglow_arduino.ino) from the repository.
 
 # Configuration
 The DIP switch (SW1) is used for external configuration.
