@@ -12,4 +12,4 @@ A [short video](https://vimeo.com/248579242) demonstrates the effect in my White
 
 ![Populated v1.1 PCB](https://github.com/smyp/afterglow/blob/master/docu/images/pcb_v11_poulated.jpg)
 
-# Read the [Instructions](https://github.com/smyp/afterglow/wiki/Instructions) to install your Afterglow board!
+# Read the [Instructions](https://github.com/smyp/afterglow/wiki/Instructions) before installing your Afterglow board!
