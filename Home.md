@@ -12,6 +12,6 @@ A [short video](https://vimeo.com/248579242) demonstrates the effect in my White
 
 ![Populated v1.1 PCB](https://github.com/smyp/afterglow/blob/master/docu/images/pcb_v11_poulated.jpg)
 
-<span style="color:red font-size:20px">
+<span style="color:red">
 Read the [Instructions](https://github.com/smyp/afterglow/wiki/Instructions) to install your Afterglow board!
 </span>
