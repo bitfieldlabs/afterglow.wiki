@@ -36,6 +36,12 @@ The length is approximately 20cm.
 ## Power
 The afterglow board needs to be supplied with 18V DC. The easiest way is to connect ground to a free pin on J103 on the WPC power driver board. The +18V can be hooked to the 18V test pin on the PDB with an alligator clip.
 
+# Installation
+## Connections
+The Afterglow board needs to be connected to the WPC Power Driver Board with the two cables described above.
+
+![Afterglow Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_installation.svg)
+
 # Fuse
 
 I propose to use a 250V 2A slow fuse. 
