@@ -24,7 +24,7 @@ Some components are optional:
 
 # Connectors
 ## WPC Connectors
-The PCB v1.1 features footprints for all 6 of the WPC lamp matrix connectors. However, most pinball machines do not use all of them, so you only need to populate the board accordingly.
+The PCBs from v1.1 onwards feature footprints for all 6 of the WPC lamp matrix connectors. However, most pinball machines do not use all of them, so you only need to populate the board accordingly.
 
 ## PDB to afterglow
 In order to connect the afterglow board to the WPC power driver board you need to assemble two connector cables:
