@@ -19,7 +19,7 @@ It's easiest to start with the SMD components as they have a very low profile. N
 ![Populated v1.1 board](https://github.com/smyp/afterglow/blob/master/docu/images/pcb_v11_poulated.jpg)
 
 Some components are optional:
-1. The configuration DIP switch SW1 can be replaced by hard wires
+1. The configuration DIP switch can be left unpopulated if you don't need the test modes
 2. Some of the output MOLEX connectors (J133_OUT-138_OUT) might not be needed. Check how many connectors are used in your pinball machine.
 
 # Connectors
@@ -58,15 +58,15 @@ The firmware of the Arduino can be uploaded with the [Afterglow Configuration To
 
 Alternatively, the Arduino firmware can be uploaded with the [Arduino IDE](https://www.arduino.cc/en/Main/Software). You need to connect the Arduino on the afterglow board with your PC via a mini USB cable. Use the [newest sketch](https://github.com/smyp/afterglow/blob/master/afterglow_arduino/afterglow_arduino.ino) from the repository.
 
-# Configuration
-The DIP switch (SW1) is used for external configuration.
-
+# Test Mode Configuration
+The DIP switch (SW1) is used for external test modeconfiguration.
 ![Config Switch](https://github.com/smyp/afterglow/blob/master/docu/images/config_switch.jpg) 
 
 The current firmware uses following switch assignment:
 1. Switch 1 is used to enable test mode. In test mode some test patterns are played in a loop.
 2. Switch 2 is used to enable replay mode. If test mode is enabled (switch 1), turning switch 2 on will activate the replay of the recorded pattern. Note: The replay feature must be compiled into the firmware binary, otherwise this switch has no effect.
 
+Software configuration is done with the [Afterglow Configuration Tool](https://github.com/smyp/afterglow/wiki/Configuration-Software).
 
 # LEDs
 The board has been tested with the cheapest China LEDs which contain only a LED plus a resistor.
