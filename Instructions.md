@@ -90,3 +90,4 @@ The afterglow board has been reported to run successfully in following machines:
   * The Addams Family (WPC89)
   * Junk Yard (WPC95)
   * Attack from Mars (WPC95)
+  * Black Rose (WPC89)
