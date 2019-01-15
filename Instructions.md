@@ -92,3 +92,4 @@ The afterglow board has been reported to run successfully in following machines:
   * Attack from Mars (WPC95)
   * Black Rose (WPC89)
   * Star Trek: The Next Generation (WPC)
+  * Bram Stoker's Dracula (WPC)
