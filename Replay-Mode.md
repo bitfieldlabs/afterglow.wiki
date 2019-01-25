@@ -1,0 +1,33 @@
+# Replay Mode
+
+The afterglow board can be run in replay mode. This is similar to the test mode, but instead of some test patterns the board replays a prerecorded lamp sequence. This can be useful for testing but it can also be used to have the afterglow board drive some decorative installation, e.g. an old playfield with the lamps still installed.
+
+Here is a video of the replay mode: 
+
+[![Replay mode demonstration video](https://i.vimeocdn.com/video/735247701_260x146.jpg)](https://vimeo.com/297542383)
+
+## Enabling Replay Mode
+
+To enable replay mode, both the test mode switch (S1) and the replay mode switch (S2) need to be active (see [test mode configuration description](https://github.com/smyp/afterglow/wiki/Instructions#Test-Mode-Configuration)). The firmware on the afterglow's Arduino needs to be compiled with the replay mode enabled and it needs to contain the recorded lamp data.
+
+## Recording Data
+
+The data can be recorded e.g. using [PinMAME](https://sourceforge.net/projects/pinmame/). There is a [patch](https://github.com/smyp/afterglow/blob/master/pinmame_replay/afterglow_replay_dump.patch) in this repository which dumps the data from pinmame. I have used it to dump attract mode data from various wpc machines.
+
+## Compiling the Firmware
+
+The recorded data must be stored in the data section in the [Arduino sketch](https://github.com/smyp/afterglow/blob/master/afterglow_arduino/afterglow_arduino.ino). There's a data variable called _kLampReplay_ which contains all recorded data:
+
+`const AG_LAMP_SWITCH_t kLampReplay[] PROGMEM =`
+`{`
+`{7, 7, 0},   // +0.000s 0`
+`{7, 7, 25}, {0, 5, 4}, {1, 4, 0}, {2, 1, 0}, {2, 5, 0}, {3, 1, 0}, {3, 5, 0}, {4, 3, 0}, {4, 5, 0}, {5, 2, 0}, `
+`{5, 5, 0}, {0, 1, 2}, {1, 1, 0}, {1, 7, 0}, {6, 1, 0}, {7, 1, 0}, {0, 5, 4}, {0, 6, 0}, {1, 5, 0}, {2, 2, 0}, `
+`{2, 6, 0}, {3, 2, 0}, {3, 5, 0}, {3, 6, 0}, {4, 5, 0}, {4, 6, 0}, {5, 3, 0}, {5, 5, 0}, {5, 6, 0}, {7, 5, 0}, `
+`{0, 1, 3}, {0, 2, 0}, {1, 1, 0}, {1, 2, 0}, {1, 4, 0}, {2, 1, 0}, {2, 5, 0}, {3, 1, 0}, {4, 3, 0}, {5, 2, 0}, 
+...
+`
+
+The firmware must be compiled with the replay mode enabled:
+
+`#define REPLAY_ENABLED`
