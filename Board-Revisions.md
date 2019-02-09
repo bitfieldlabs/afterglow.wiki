@@ -6,14 +6,14 @@ Some notable _features_:
 * Configuration DIP Switch 4 unusable as it is connected to the Arduino nano LED pin
 * Only one row and one column output connector
 
-# v1.01
+# v1.1
 * Added 74HC595 output enable pullups
 * Added all output connectors
 
-# v1.02
+# v1.2
 SMD version by Marcus.
 
-# v1.03
+# v1.3
 SMD version.
 Some changes over last revision:
 * Added column output 10k pulldown resistors
