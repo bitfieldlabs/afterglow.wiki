@@ -59,12 +59,13 @@ The firmware of the Arduino can be uploaded with the [Afterglow Configuration To
 Alternatively, the Arduino firmware can be uploaded with the [Arduino IDE](https://www.arduino.cc/en/Main/Software). You need to connect the Arduino on the afterglow board with your PC via a mini USB cable. Use the [newest sketch](https://github.com/smyp/afterglow/blob/master/afterglow_arduino/afterglow_arduino.ino) from the repository.
 
 # Test Mode Configuration
-The DIP switch (SW1) is used for external test modeconfiguration.
+The DIP switch (SW1) is used for external configuration.
 ![Config Switch](https://github.com/smyp/afterglow/blob/master/docu/images/config_switch.jpg) 
 
 The current firmware uses following switch assignment:
 1. Switch 1 is used to enable test mode. In test mode some test patterns are played in a loop.
 2. Switch 2 is used to enable replay mode. If test mode is enabled (switch 1), turning switch 2 on will activate the replay of the recorded pattern. Note: The replay feature must be compiled into the firmware binary, otherwise this switch has no effect.
+3. (Firmware v106+) Switch 3 chooses the frequency of the matrix update. This has an effect on brightness of the lamps as well as the smoothness of the fading. If the switch is off, the frequency is set to 4kHz. If the switch is active 2kHz will be used.
 
 Software configuration is done with the [Afterglow Configuration Tool](https://github.com/smyp/afterglow/wiki/Configuration-Software).
 
