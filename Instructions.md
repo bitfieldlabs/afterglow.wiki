@@ -66,6 +66,7 @@ The current firmware uses following switch assignment:
 1. Switch 1 is used to enable test mode. In test mode some test patterns are played in a loop.
 2. Switch 2 is used to enable replay mode. If test mode is enabled (switch 1), turning switch 2 on will activate the replay of the recorded pattern. Note: The replay feature must be compiled into the firmware binary, otherwise this switch has no effect.
 3. (Firmware v106+) Switch 3 chooses the frequency of the matrix update. This has an effect on brightness of the lamps as well as the smoothness of the fading. If the switch is off, the frequency is set to 4kHz. If the switch is active 2kHz will be used.
+4. (Firmware v107+) Switch 4 enables pass-through mode. In this mode the input is replicated on the output directly.
 
 Software configuration is done with the [Afterglow Configuration Tool](https://github.com/smyp/afterglow/wiki/Configuration-Software).
 
