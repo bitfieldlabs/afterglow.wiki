@@ -36,7 +36,7 @@ The length is approximately 20cm.
 ## Power
 The afterglow board needs to be supplied with 18V DC. The easiest way is to connect ground to a free pin on J103 on the WPC power driver board. The +18V can be hooked to the 18V test pin on the PDB with an alligator clip.
 
-# Installation
+# WPC Installation
 ## Connections
 The Afterglow board needs to be connected to the WPC Power Driver Board with the two cables described above.
 **All** lamp connectors (J133-J138) must be connected to the Afterglow Board. Do not leave Lamp connectors connected to the WPC PPD!
@@ -48,6 +48,11 @@ The easiest location to mount the Afterglow Board is at the bottom of the backbo
 ![Populated v1.1 board](https://github.com/smyp/afterglow/blob/master/docu/images/ag_v13_mounting.jpg)
 ![Populated v1.1 board](https://github.com/smyp/afterglow/blob/master/docu/images/ag_v13_mounting_2.jpg)
 ![Populated v1.1 board](https://github.com/smyp/afterglow/blob/master/docu/images/ag_v13_mounting_3.jpg)
+
+# System 11 Installation
+## Connections
+The Afterglow board can be hooked between the System 11 CPU Board and the Interconnect Board. This way the lamps remain connected to the Interconnect Board. 18V power can be taken from the 1J4 and 1J5 connectors of the CPU board.
+![Afterglow Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_installation_sys11.svg)
 
 # Fuse
 
