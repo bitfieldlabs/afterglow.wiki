@@ -6,9 +6,13 @@ Some notable _features_:
 * Configuration DIP Switch 4 unusable as it is connected to the Arduino nano LED pin
 * Only one row and one column output connector
 
+![afterglow](https://github.com/smyp/afterglow/blob/master/docu/images/pcb_v10_inc.jpg "Afterglow PCB v1.0")
+
 # v1.1
 * Added 74HC595 output enable pullups
 * Added all output connectors
+
+![afterglow](https://github.com/smyp/afterglow/blob/master/docu/images/pcb_v11_poulated.jpg "Afterglow PCB v1.1")
 
 # v1.2
 SMD version by Marcus.
@@ -22,3 +26,5 @@ Some changes over last revision:
 * Added a 0.2Ohm current measurement resistor to GND line
 * Moved DIP switch to D8-D11 so that all switches can be used and the LED of the Arduino nano is kept free
 * Removed the status LED, use the Arduino LED instead
+
+![afterglow](https://github.com/smyp/afterglow/blob/master/docu/images/pcb_v13_populated.jpg "Afterglow PCB v1.3")
