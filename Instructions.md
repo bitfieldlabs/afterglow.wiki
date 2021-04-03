@@ -100,6 +100,7 @@ Alternatively, the Arduino firmware can be uploaded with the [Arduino IDE](https
 
 # Test Mode Configuration
 The DIP switch (SW1) is used for external configuration.
+
 ![Config Switch](https://github.com/smyp/afterglow/blob/master/docu/images/config_switch.jpg) 
 
 The current firmware uses following switch assignment:
