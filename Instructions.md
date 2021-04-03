@@ -56,7 +56,7 @@ The Afterglow board can be hooked between the System 11 CPU Board and the Interc
 
 # Data East Installation
 ## Connections
-The Afterglow board can be connected directly to the Data East CPU board connectors CN6 (rows), CN7 (columns), CN4 (GND) and CN5 (+18V). For the output two adapter cables must be prepared.
+The Afterglow board can be connected directly to the Data East CPU board connectors CN6 (rows), CN7 (columns), CN4 (+18V) and CN5 (GND). For the output two adapter cables must be prepared.
 ![Afterglow DE Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_installation_data_east.svg)
 ![Populated v1.1 board](https://github.com/smyp/afterglow/blob/master/docu/images/data_east_installation_1.jpg)
 
