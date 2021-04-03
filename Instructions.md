@@ -1,3 +1,27 @@
+# Table of Content
+- [Important Notes](#important-notes)
+- [Assembly](#assembly)
+  * [PCB v1.3](#pcb-v13)
+  * [PCB v1.1](#pcb-v11)
+- [Connectors](#connectors)
+  * [WPC Connectors](#wpc-connectors)
+  * [PDB to afterglow](#pdb-to-afterglow)
+  * [Power](#power)
+- [WPC Installation](#wpc-installation)
+  * [Connections](#connections)
+  * [Mounting](#mounting)
+- [System 11 Installation](#system-11-installation)
+  * [Connections](#connections-1)
+- [Data East Installation](#data-east-installation)
+  * [Connections](#connections-2)
+  * [Mounting](#mounting-1)
+- [Fuse](#fuse)
+- [Firmware Upload](#firmware-upload)
+- [Test Mode Configuration](#test-mode-configuration)
+- [LEDs](#leds)
+- [Incandescents](#incandescents)
+- [Pinball Machines](#pinball-machines)
+
 # Important Notes
 * Current board version is **v1.3**. Older revisions may have some limitations. Check the [board revisions](https://github.com/smyp/afterglow/wiki/Board-Revisions) page.
 * When using the afterglow board, **connect all WPC connectors to the afterglow board**! Do not leave some of the connectors connected to the WPC PPD as it will cause undesired flows of current, damaging the input shift register.
