@@ -52,7 +52,13 @@ The easiest location to mount the Afterglow Board is at the bottom of the backbo
 # System 11 Installation
 ## Connections
 The Afterglow board can be hooked between the System 11 CPU Board and the Interconnect Board. This way the lamps remain connected to the Interconnect Board. 18V power can be taken from the 1J4 and 1J5 connectors of the CPU board.
-![Afterglow Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_installation_sys11.svg)
+![Afterglow Sys11 Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_installation_sys11.svg)
+
+# Data East Installation
+## Connections
+The Afterglow board can be connected directly to the Data East CPU board connectors CN6 (rows), CN7 (columns), CN4 (GND) and CN5 (+18V). For the output two adapter cables must be prepared.
+![Afterglow DE Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_installation_data_east.svg)
+
 
 # Fuse
 
