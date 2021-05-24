@@ -1,10 +1,3 @@
-# Table of Content
-- [v1.0](#v100)
-- [v1.1](#v110)
-- [v1.2](#v120)
-- [v1.3](#v130)
-- [v1.4](#v140)
-
 # v1.00
 This is the very first prototype.
 
