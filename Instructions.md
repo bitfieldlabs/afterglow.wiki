@@ -73,6 +73,7 @@ The afterglow board needs to be supplied with 18V DC. The easiest way is to conn
 ## Connections
 The Afterglow board needs to be connected to the WPC Power Driver Board with the two cables described above.
 **All** lamp connectors (J133-J138) must be connected to the Afterglow Board. Do not leave Lamp connectors connected to the WPC PPD!
+For board revisions 1.3 and earlier the +18V input must be connected to the power driver board as well.
 ![Afterglow Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_installation.svg)
 
 ## Mounting
