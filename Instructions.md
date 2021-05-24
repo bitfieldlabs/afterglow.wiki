@@ -63,7 +63,8 @@ The length is approximately 20cm.
 
 ### v1.4
 Board revision 1.4 can use the +18V from the column connector (_J138 IN_). Do not connect the "+" pin on the +/-18V connector when powering the board like this!
-The board can still be powered directly from a 18V source. When doing this, remove the zero Ohm resistor (bridge) R67 in order to cut the power input from the columns.
+The board can still be powered directly from a 18V source. When doing this, remove the zero Ohm resistor (bridge) R67 in order to cut the power input from the columns.<br/>
+**You still need to connect ground (- pin of the +/-18V connector) to the power driver board!**
 
 ### v1.3 and below
 The afterglow board needs to be supplied with 18V DC. The easiest way is to connect ground to a free pin on J103 on the WPC power driver board. The +18V can be hooked to the 18V test pin on the PDB with an alligator clip.
