@@ -30,7 +30,7 @@ Some changes over last revision:
 ![afterglow](https://github.com/smyp/afterglow/blob/master/docu/images/pcb_v13_populated.jpg "Afterglow PCB v1.3")
 
 # v1.4
-+18V from columns
++18V from columns<br/>
 This version is the same as v1.3 with one new feature:
  * There are new Schottky diodes on the board which allow for using the +18V from the columns connector (J138 IN) directly. When powering the board like this only the ground pin (- pin on the +/-18V connector) needs to be connected to the power driver board.
 
