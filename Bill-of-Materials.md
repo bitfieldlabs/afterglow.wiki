@@ -2,7 +2,7 @@
 
 |Ref |Quantity |Value |Component |Link |
 |-----|---------|-------|-----------|------|
-|R1-R18, R21-R24, R19, R20 | 24 | 1k | Resistor SMD 805 | |
+|R1-R24 | 24 | 1k | Resistor SMD 805 | |
 |R35-R42 | 8 | 2k | Resistor SMD 805 | |
 |R43, R45, R47, R49, R51, R53, R55, R57 | 8 | 220 | Resistor SMD 805 | |
 |R25, R27-R34, R44, R46, R48, R50, R52, R54, R56, R58-R66 | 25 | 10k | Resistor SMD 805 | |
@@ -42,7 +42,7 @@ Additionally two cables are needed to connect J134_IN and J138_IN to the WPC Pow
 
 |Ref |Quantity |Value |Component |Link |
 |-----|---------|-------|-----------|------|
-|R1-R18, R21-R24, R19, R20 | 24 | 1k | Resistor SMD 805 | |
+|R1-R24 | 24 | 1k | Resistor SMD 805 | |
 |R35-R42 | 8 | 2k | Resistor SMD 805 | |
 |R43, R45, R47, R49, R51, R53, R55, R57 | 8 | 220 | Resistor SMD 805 | |
 |R25, R27-R34, R44, R46, R48, R50, R52, R54, R56, R58-R66 | 25 | 10k | Resistor SMD 805 | |
