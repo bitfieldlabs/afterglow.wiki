@@ -1,7 +1,7 @@
 # Table of Content
 - [Important Notes](#important-notes)
 - [Assembly](#assembly)
-  * [PCB v1.3](#pcb-v13)
+  * [PCB v1.3/1.4](#pcb-v13)
   * [PCB v1.1](#pcb-v11)
 - [Connectors](#connectors)
   * [WPC Connectors](#wpc-connectors)
@@ -23,14 +23,15 @@
 - [Pinball Machines](#pinball-machines)
 
 # Important Notes
-* Current board version is **v1.3**. Older revisions may have some limitations. Check the [board revisions](https://github.com/smyp/afterglow/wiki/Board-Revisions) page.
+* Current board version is **v1.4**. Older revisions may have some limitations. Check the [board revisions](https://github.com/smyp/afterglow/wiki/Board-Revisions) page.
+* When using a **v1.4** board then **do not connect the + pin** of the */-18V connector. Only connect ground.
 * Board revision 1.3 has the J138 OUT connector pin 1 labelled on the wrong side! The pin labelled "1" is actually pin 9.
 * When using the afterglow board, **connect all WPC connectors to the afterglow board**! Do not leave some of the connectors connected to the WPC PPD as it will cause undesired flows of current, damaging the input shift register.
 * Switch 1 of the configuration DIP switch is inactive on board revisions 1.0-1.2 due to an unlucky pin assignment on the arduino.
 * Regulating the input 18V to 5V requires some care. **Please read the [5V page](https://github.com/smyp/afterglow/wiki/Regulating-5V) and choose a solution for your board.**
 
 # Assembly
-## PCB v1.3
+## PCB v1.3/v1.4
 Some tips for the assembly:
 * Populate all SMD parts first, solder the connectors last
 * Be careful when handling the MOSFETs, they are very sensitive to ESD damage
@@ -59,7 +60,14 @@ In order to connect the afterglow board to the WPC power driver board you need t
 The length is approximately 20cm.
 
 ## Power
+
+### v1.4
+Board revision 1.4 can use the +18V from the column connector (_J138 IN_). Do not connect the "+" pin on the +/-18V connector when powering the board like this!
+The board can still be powered directly from a 18V source. When doing this, remove the zero Ohm resistor (bridge) R67 in order to cut the power input from the columns.
+
+### v1.3 and below
 The afterglow board needs to be supplied with 18V DC. The easiest way is to connect ground to a free pin on J103 on the WPC power driver board. The +18V can be hooked to the 18V test pin on the PDB with an alligator clip.
+
 
 # WPC Installation
 ## Connections
