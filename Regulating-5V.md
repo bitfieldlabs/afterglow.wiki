@@ -18,17 +18,22 @@ not, an external low VCC reset protection circuit can be used. If a reset occurs
 attempting to decode and execute instructions, effectively protecting the SPMCSR Register and thus the 
 Flash from unintentional writes.
 
-The solution is to change the [brown out detection](https://www.youtube.com/watch?v=G90Xd2ssxog) level of the Arduino from the default 2.7V to 4.3V. This will put the Arduino into reset as soon as the input voltage drops below 4.3V. The Arduino will be safe this way. However, fusing the Arduino requires physical pogrammer access as the fuses cannot be changed through the Arduino bootloader.
+The solution is to change the [brown out detection](https://www.youtube.com/watch?v=G90Xd2ssxog) level of the Arduino from the default 2.7V to 4.3V. This will put the Arduino into reset as soon as the input voltage drops below 4.3V. The Arduino will be safe this way. 
 
-You can read here how to [build your own ISP](https://www.arduino.cc/en/Tutorial/ArduinoISP). To configure the brown out detection level (BODLEVEL) to 4.3V you need to change the extended fuse to 0xfc. See a [fuse calculator](http://www.engbedded.com/fusecalc) for details, the Arduino nano is powered by the Atmega 328p.
+Fusing the Arduino requires physical programmer access as the fuses cannot be changed through the Arduino bootloader.
+You can read here how to [build your own ISP](https://www.arduino.cc/en/Tutorial/ArduinoISP). Alternatively just buy a readily available ISP programmer, e.g. from [Pololu](https://www.pololu.com/product/1300).
 
-I have fused the Arduino with following _avrdude_ command:
+To configure the brown out detection level (BODLEVEL) to 4.3V you need to change the extended fuse to 0xfc. See a [fuse calculator](http://www.engbedded.com/fusecalc) for details, the Arduino nano is powered by the Atmega 328p. This can be don using the [avrdude](http://savannah.nongnu.org/projects/avrdude) software.
+
+I have fused the Arduino with following _avrdude_ command on Linux:
 
 `avrdude -v -V -patmega328p -cavrisp -b19200 -P/dev/ttyUSB0 -D -F -Uefuse:w:0xfc:m`
 
 The fuses can be read like this:
 
 `avrdude -v -V -patmega328p -cavrisp -b19200 -P/dev/ttyUSB0 -D -F -Uefuse:r:-:i`
+
+When using _avrdude_ on Windows, the port command will look something like `-Pcom<serial port number>`.
 
 ## Using a DC/DC Converter
 More sophisticated DC/DC converters can be used. They often provide undervoltage shutdown and additional nice features like short detection.
