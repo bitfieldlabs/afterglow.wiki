@@ -18,7 +18,7 @@
 | U7 | 1 | | ULN2803A SOIC-18 | [595-ULN2803ADWR](https://www.mouser.ch/ProductDetail/595-ULN2803ADWR) |[ULN 2803 ADW](https://www.reichelt.de/eight-darlington-arrays-soic-18-uln-2803-adw-p189072.html?&trstct=pos_2&nbc=1) |
 |Q1-Q8 | 8 | | IRFR9024NTRPBF TO-252-2 | [942-IRFR9024NTRPBF](https://www.mouser.ch/ProductDetail/942-IRFR9024NTRPBF) |[IRFR9024NPBF](https://www.reichelt.de/mosfet-p-ch-55v-11a-0-175r-to252aa-irfr9024npbf-p254777.html?&trstct=pos_0&nbc=1) |
 |Q9-Q16 | 8 | | IRLR024NTRPBF TO-252-2 | [942-IRLR024NTRPBF](https://www.mouser.ch/ProductDetail/942-IRLR024NTRPBF) |[IRLR024NPBF](https://www.reichelt.de/mosfet-n-logl-55v-17a-0-065r-to252aa-irlr024npbf-p254823.html?&trstct=pos_0&nbc=1) |
-| F1 | 2 | 2A SB | Fuseholder6x32 | [693-0751.0062](https://www.mouser.ch/ProductDetail/693-0751.0062) |[Holder: SCH 7510052
+| F1 | 2 | 2A SB | Fuseholder6x32 | [693-0751.0062](https://www.mouser.ch/ProductDetail/693-0751.0062) |Holder: SCH 7510052
 Fuse: LITT 0218002.MXP](
 | J1,J5,J7 | 3 | | Molex_KK 9 Pins 3.96mm | [538-09-65-2098](https://www.mouser.ch/ProductDetail/538-09-65-2098) |  |
 | J2,J4,J6,J8 | 4 | | Molex_KK 9 Pins 2.54mm | [538-22-27-2091](https://www.mouser.ch/ProductDetail/538-22-27-2091) |  |
