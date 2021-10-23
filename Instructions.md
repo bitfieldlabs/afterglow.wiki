@@ -24,9 +24,9 @@
 
 # Important Notes
 * Current board version is **v1.4**. Older revisions may have some limitations. Check the [board revisions](https://github.com/smyp/afterglow/wiki/Board-Revisions) page.
-* When using a **v1.4** board then **do not connect the + pin** of the +/-18V connector. Only connect ground in this case.
+* When using a **v1.4** board using power from the columns then **do not connect the + pin** of the +/-18V connector. Only connect ground in this case.
 * Board revision 1.3 has the J138 OUT connector pin 1 labelled on the wrong side! The pin labelled "1" is actually pin 9.
-* When using the afterglow board, **connect all WPC connectors to the afterglow board**! Do not leave some of the connectors connected to the WPC PPD as it will cause undesired flows of current, damaging the input shift register.
+* When using the afterglow board, **connect all WPC lamp matrix connectors to the afterglow board**! Do not leave some of the connectors connected to the WPC PPD as it will cause undesired flows of current, damaging the input shift register.
 * Switch 1 of the configuration DIP switch is inactive on board revisions 1.0-1.2 due to an unlucky pin assignment on the arduino.
 * Regulating the input 18V to 5V requires some care. **Please read the [5V page](https://github.com/smyp/afterglow/wiki/Regulating-5V) and choose a solution for your board.**
 
