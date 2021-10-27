@@ -148,6 +148,9 @@ The afterglow board has been reported to run successfully in following machines:
   * Star Trek: The Next Generation (WPC)
   * Bram Stoker's Dracula (WPC)
   * ...and many more
+* WPC95
+  * Tales of the Arabian Nights
+  * ...and many more
 * System 11
   * Whirlwind
 * Data East
