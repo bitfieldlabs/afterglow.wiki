@@ -6,8 +6,8 @@
 |R35-R42 | 8 | 2k | Resistor SMD 805 | |[SMD-0805 2,20K](https://www.reichelt.de/smd-widerstand-0805-2-2-kohm-125-mw-1--smd-0805-2-20k-p32890.html?&nbc=1) |
 |R43, R45, R47, R49, R51, R53, R55, R57 | 8 | 220 | Resistor SMD 805 | |[SMD-0805 220](https://www.reichelt.de/smd-widerstand-0805-220-ohm-125-mw-1--smd-0805-220-p32878.html?&nbc=1) |
 |R25, R27-R34, R44, R46, R48, R50, R52, R54, R56, R58-R66 | 25 | 10k | Resistor SMD 805 | |[RND 0805 1 10K](https://www.reichelt.de/smd-widerstand-0805-10-kohm-125-mw-1--rnd-0805-1-10k-p183251.html?&nbc=1) |
-|R67 | 1 | 0 | Zero Ohm Resistor/Wire bridge | | |
 |R26 | 1 | 0.22 | Resistor SMD 2512 | [756-LRMAP2512R20FT4](https://www.mouser.ch/ProductDetail/756-LRMAP2512R20FT4) |[ISA SMS-R220-1](https://www.reichelt.de/smd-widerstand-2512-220-mohm-3-w-1--isa-sms-r220-1-p238436.html?&trstct=pos_0&nbc=1) |
+|R67 | 1 | 0 | Zero Ohm Resistor/Wire bridge | Only needs to be populated/closed when using +18V from columns | |
 | C1 | 1 | 1000uF | Capacitor THT | [667-EEU-FS1V102LB](https://www.mouser.ch/ProductDetail/667-EEU-FS1V102LB) |[S-F 1M 35](https://www.reichelt.de/elko-radial-1-000-f-35v-rm5-105-c-10000h-20--s-f-1m-35-p228673.html?&nbc=1) |
 |C2, C4 | 2| 0.33uF | Capacitor SMD | [80-C0805C334K3RAUTO](https://www.mouser.ch/ProductDetail/80-C0805C334K3RAUTO) |[KEM X7R0805 330N](https://www.reichelt.de/vielschicht-kerko-330nf-50v-125-c-kem-x7r0805-330n-p207075.html?&nbc=1) |
 | C3 | 1 | 0.1uF | Capacitor SMD | [80-C0805C104J5RAUTO](https://www.mouser.ch/ProductDetail/80-C0805C104J5RAUTO) |[KEM X7R0805 100N](https://www.reichelt.de/vielschicht-kerko-100nf-50v-125-c-kem-x7r0805-100n-p207073.html?&nbc=1) |
