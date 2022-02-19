@@ -155,3 +155,5 @@ The afterglow board has been reported to run successfully in following machines:
   * Whirlwind
 * Data East
   * Jurassic Park
+* Whitestar
+  * Ripley's Believe It Or Not!
