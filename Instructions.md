@@ -108,6 +108,7 @@ Installation in a Whitestar game is straightforward as power is available on the
 ![Afterglow Whitestar Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_installation_whitestar.svg)
 
 The board should fit right on the unused sockets in the backbox left to the PDB.
+![Afterglow Whitestar Mounting](https://github.com/smyp/afterglow/blob/master/docu/images/ag_whitestar_mounting.jpg)
 
 # Fuse
 
