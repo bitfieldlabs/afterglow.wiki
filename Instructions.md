@@ -100,6 +100,11 @@ The Afterglow board can be connected directly to the Data East CPU board connect
 The Afterglow board can be easily mounted at the right side of the backbox.
 ![Populated v1.1 board](https://github.com/smyp/afterglow/blob/master/docu/images/data_east_installation_2.jpg)
 
+# Stern Whitestar Installation
+## Connections
+Installation in a Whitestar game is straightforward as power is available on the lamp column and row connectors (J12 and J11) on the power driver board.
+![Afterglow Whitestar Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_whitestar.svg)
+
 # Fuse
 
 I propose to use a 250V 2A slow fuse. 
