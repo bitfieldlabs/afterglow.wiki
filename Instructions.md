@@ -17,6 +17,7 @@
   * [Mounting](#mounting-1)
 - [Stern Whitestar Installation](#stern-whitestar-installation)
   * [Connections](#connections-3)
+  * [Mounting](#mounting-2)
 - [Fuse](#fuse)
 - [Firmware Upload](#firmware-upload)
 - [Test Mode Configuration](#test-mode-configuration)
@@ -107,6 +108,7 @@ The Afterglow board can be easily mounted at the right side of the backbox.
 Installation in a Whitestar game is straightforward as power is available on the lamp column and row connectors (J12 and J11) on the power driver board. Note that the two power lines are unused on the original connectors.
 ![Afterglow Whitestar Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_installation_whitestar.svg)
 
+## Mounting
 The board should fit right on the unused sockets in the backbox left to the PDB.
 ![Afterglow Whitestar Mounting](https://github.com/smyp/afterglow/blob/master/docu/images/ag_whitestar_mounting.jpg)
 
