@@ -15,6 +15,8 @@
 - [Data East Installation](#data-east-installation)
   * [Connections](#connections-2)
   * [Mounting](#mounting-1)
+- [Stern Whitestar Installation](#whitestar-installation)
+  * [Connections](#connections-3)
 - [Fuse](#fuse)
 - [Firmware Upload](#firmware-upload)
 - [Test Mode Configuration](#test-mode-configuration)
@@ -103,7 +105,7 @@ The Afterglow board can be easily mounted at the right side of the backbox.
 # Stern Whitestar Installation
 ## Connections
 Installation in a Whitestar game is straightforward as power is available on the lamp column and row connectors (J12 and J11) on the power driver board.
-![Afterglow Whitestar Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_whitestar.svg)
+![Afterglow Whitestar Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_installation_whitestar.svg)
 
 # Fuse
 
