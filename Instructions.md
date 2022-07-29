@@ -15,7 +15,7 @@
 - [Data East Installation](#data-east-installation)
   * [Connections](#connections-2)
   * [Mounting](#mounting-1)
-- [Stern Whitestar Installation](#whitestar-installation)
+- [Stern Whitestar Installation](#stern-whitestar-installation)
   * [Connections](#connections-3)
 - [Fuse](#fuse)
 - [Firmware Upload](#firmware-upload)
