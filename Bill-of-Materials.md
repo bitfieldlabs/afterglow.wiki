@@ -1,3 +1,6 @@
+# v2.1 (Whitestar)
+The Afterglow S.A.M./Whitestar BOM is [here in the repository](https://github.com/bitfieldlabs/afterglow/blob/master/afterglow_whitestar_pcb_v21/gerber/afterglow_whitestar_cpl_jlc.csv).
+
 # v1.4
 
 |Ref |Quantity |Value |Component |Mouser Link |Reichelt Link |
