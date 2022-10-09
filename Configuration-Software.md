@@ -5,6 +5,7 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/9/95/Tux-icon-mono.svg" width="32"> Linux Version 0.4: [Download](https://github.com/smyp/afterglow/raw/master/afterglow_config/binaries/linux/afterglow_config_linux_newest.zip)
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/2/2b/Windows_logo_2012-Black.svg" width="32"> Windows Version 0.5: [Download](https://github.com/smyp/afterglow/raw/master/afterglow_config/binaries/win/afterglow_config_win_newest.zip)
+
 This version supports the Whitestar boards.
 
 ## <img src="https://github.com/KDE/breeze-icons/blob/master/icons/devices/22/drive-harddisk-root.svg" width="32"> Installation
