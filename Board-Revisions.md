@@ -37,3 +37,9 @@ This version is the same as v1.3 with one new feature:
 Notice that this board is slightly wider than version 1.3.
 
 ![afterglow](https://github.com/smyp/afterglow/blob/master/docu/images/pcb_v14_populated.jpg "Afterglow PCB v1.4")
+
+# v1.5
+This version is the same as v1.4 but in a single sided layout for easier production.
+The 0.2Ohm current measurement resistor to GND line has been removed again.
+
+![afterglow](https://github.com/smyp/afterglow/blob/master/docu/images/pcb_v15_populated.jpg "Afterglow PCB v1.5")
