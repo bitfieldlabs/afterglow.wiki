@@ -40,6 +40,6 @@ Notice that this board is slightly wider than version 1.3.
 
 # v1.5
 This version is the same as v1.4 but in a single sided layout for easier production.
-The 0.2Ohm current measurement resistor to GND line has been removed again.
+The 0.2 Ohm current measurement resistor to GND line has been removed again.
 
 ![afterglow](https://github.com/smyp/afterglow/blob/master/docu/images/pcb_v15_populated.jpg "Afterglow PCB v1.5")
