@@ -82,6 +82,7 @@ For board revisions 1.3 and earlier the +18V input must be connected to the powe
 
 ## Mounting
 The easiest location to mount the Afterglow Board is at the bottom of the backbox. This avoids having extensions for the lamp connectors.
+There is also a 3D printable PCB holder made by biglouie on [Thingiverse](https://www.thingiverse.com/thing:4724480).
 
 ![Populated v1.1 board](https://github.com/smyp/afterglow/blob/master/docu/images/ag_v13_mounting.jpg)
 ![Populated v1.1 board](https://github.com/smyp/afterglow/blob/master/docu/images/ag_v13_mounting_2.jpg)
