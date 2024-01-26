@@ -37,7 +37,7 @@ When using _avrdude_ on Windows, the port command will look something like `-Pco
 
 | :boom: WARNING  :boom:            |
 |:---------------------------|
-| Also, when using these regulators, **you can easily damage the board when ground is left unconnected**! In this case the resulting voltage is far too high. When now the row input switches to ground, there is a path for this high voltage through the 74165 shift register U2, which often kills this chip. |
+| Also, when using these regulators, **you can easily damage the board when ground is left unconnected**! When now a row input switches to ground, there is a path for the full lamp matrix current through the 74165's clamping diode at the row input pin, which the chip doesn't like. |
 
 ## Using a DC/DC Converter
 More sophisticated DC/DC converters can be used. They often provide undervoltage shutdown and additional nice features like short detection.
