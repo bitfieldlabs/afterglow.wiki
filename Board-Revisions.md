@@ -43,3 +43,15 @@ This version is the same as v1.4 but in a single sided layout for easier product
 The 0.2 Ohm current measurement resistor to GND line has been removed again.
 
 ![afterglow](https://github.com/smyp/afterglow/blob/master/docu/images/pcb_v15_populated.jpg "Afterglow PCB v1.5")
+
+# v3.0
+This is a complete overhaul of the afterglow board. 
+
+Changes compared to previous boards include:
+* Support for WPC, Data East, System 11 and Whitestar/S.A.M. with one single board
+* RP2040 microprocessor, allowing for higher resolution PWM
+* Completely new firmware, see [here](https://github.com/bitfieldlabs/afterglow/tree/master/afterglow_rp2040_firmware)
+* Row input isolation using optocouplers, reducing the risk of damaging the board when no ground is connected
+* Support for hats, e.g.  for connectivity, debugging or modding
+
+![afterglow](https://github.com/smyp/afterglow/blob/master/docu/images/ag_30_debug.jpg "Afterglow PCB v3.0 wearing a debug hat")
