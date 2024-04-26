@@ -128,6 +128,11 @@ The board should fit right on the unused sockets in the backbox left to the PDB.
 I propose to use a 250V 2A slow fuse. 
 
 # Firmware Upload
+
+## PCB v3.0
+The RP2040 firmware can be uploaded by putting the chip in firmware update mode. This is achieved by pressing the boot select button (SW2, next to the USB port) when powering the board. A mass storage device will appear on your computer (connected via USB). Copy the UF2 firmware binary [provided in the repository](https://github.com/bitfieldlabs/afterglow/tree/master/afterglow_rp2040_firmware/firmware_binary_uf2) to this drive. The chip will reboot automatically and run the new firmware.
+
+## PCB v1.5 and below
 The firmware of the Arduino can be uploaded with the [Afterglow Configuration Tool](https://github.com/smyp/afterglow/wiki/Configuration-Software). It automatically fetches the latest revision from the repository.
 
 Alternatively, the Arduino firmware can be uploaded with the [Arduino IDE](https://www.arduino.cc/en/Main/Software). You need to connect the Arduino on the afterglow board with your PC via a mini USB cable. Use the [newest sketch](https://github.com/smyp/afterglow/blob/master/afterglow_arduino/afterglow_arduino.ino) from the repository.
