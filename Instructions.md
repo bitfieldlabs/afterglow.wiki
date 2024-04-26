@@ -74,7 +74,7 @@ The length is approximately 20cm.
 
 ## Power
 
-### v1.4
+### v1.4 and above
 Board revision 1.4 can use the +18V from the column connector (_J138 IN_). Do not connect the "+" pin on the +/-18V connector when powering the board like this!
 The board can still be powered directly from a 18V source. When doing this, remove the zero Ohm resistor (bridge) R67 in order to cut the power input from the columns.<br/>
 **You still need to connect ground (- pin of the +/-18V connector) to the power driver board!**
@@ -133,16 +133,25 @@ The firmware of the Arduino can be uploaded with the [Afterglow Configuration To
 Alternatively, the Arduino firmware can be uploaded with the [Arduino IDE](https://www.arduino.cc/en/Main/Software). You need to connect the Arduino on the afterglow board with your PC via a mini USB cable. Use the [newest sketch](https://github.com/smyp/afterglow/blob/master/afterglow_arduino/afterglow_arduino.ino) from the repository.
 
 # Test Mode Configuration
-The DIP switch (SW1) is used for external configuration.
+The DIP switch (SW1) is used for basic configuration.
 
 ![Config Switch](https://github.com/smyp/afterglow/blob/master/docu/images/config_switch.jpg) 
 
+## PCB version 3.0
+The current firmware uses following switch assignment:
+1. Switch 1 is used to enable test mode. In test mode some test patterns are played in a loop.
+2. Switch 2 is used to select the LED frequency. Switch off chooses 400Hz, on chooses 1kHz. While the faster frequency may reduce flicker, it is also slightly less bright.
+2. Switch 3 is used to select the brightness mapping between logarithmic (off) and linear (on).
+4. Switch 4 enables pass-through mode. In this mode the input is replicated on the output directly.
+
+## PCB versions 1.5 and below
 The current firmware uses following switch assignment:
 1. Switch 1 is used to enable test mode. In test mode some test patterns are played in a loop.
 2. Switch 2 is used to enable replay mode. If test mode is enabled (switch 1), turning switch 2 on will activate the replay of the recorded pattern. Note: The replay feature must be compiled into the firmware binary, otherwise this switch has no effect.
 3. (Firmware v106+) Switch 3 chooses the frequency of the matrix update. This has an effect on brightness of the lamps as well as the smoothness of the fading. If the switch is off, the frequency is set to 4kHz. If the switch is active 2kHz will be used.
 4. (Firmware v107+) Switch 4 enables pass-through mode. In this mode the input is replicated on the output directly.
 
+## Software configuration
 Software configuration is done with the [Afterglow Configuration Tool](https://github.com/smyp/afterglow/wiki/Configuration-Software).
 
 # LEDs
