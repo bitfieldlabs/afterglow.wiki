@@ -1,6 +1,7 @@
 # Table of Content
 - [Important Notes](#important-notes)
 - [Assembly](#assembly)
+  * [PCB v3.0](#pcb-v30)
   * [PCB v1.3/1.4](#pcb-v13)
   * [PCB v1.1](#pcb-v11)
 - [Connectors](#connectors)
@@ -34,6 +35,9 @@
 * Regulating the input 18V to 5V requires some care. **Please read the [5V page](https://github.com/smyp/afterglow/wiki/Regulating-5V) and choose a solution for your board.**
 
 # Assembly
+## PCB v3.0
+This board should be produced and populated in a factory. Some components like the RP2040 microprocessor are very hard to solder by hand.
+
 ## PCB v1.3/v1.4
 Some tips for the assembly:
 * Populate all SMD parts first, solder the connectors last
