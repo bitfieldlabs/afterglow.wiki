@@ -53,5 +53,6 @@ Changes compared to previous boards include:
 * Completely new firmware, see [here](https://github.com/bitfieldlabs/afterglow/tree/master/afterglow_rp2040_firmware)
 * Row input isolation using optocouplers, reducing the risk of damaging the board when no ground is connected
 * Support for hats, e.g.  for connectivity, debugging or modding
+* Optimized for easy and cheap production
 
 ![afterglow](https://github.com/smyp/afterglow/blob/master/docu/images/ag_30_debug.jpg "Afterglow PCB v3.0 wearing a debug hat")
