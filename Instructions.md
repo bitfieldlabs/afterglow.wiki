@@ -5,6 +5,7 @@
   * [PCB v1.3/1.4](#pcb-v13)
   * [PCB v1.1](#pcb-v11)
 - [Connectors](#connectors)
+  * [v3.0 Connectors](#v30-connectors)
   * [WPC Connectors](#wpc-connectors)
   * [PDB to afterglow](#pdb-to-afterglow)
   * [Power](#power)
@@ -56,6 +57,11 @@ Some components are optional:
 2. Some of the output MOLEX connectors (J133_OUT-138_OUT) might not be needed. Check how many connectors are used in your pinball machine.
 
 # Connectors
+## v3.0 Connectors
+The PCB v3.0 allows to connect WPC machines directly on the PCB. See instructions below. The only difference compared to older revisions of the board is that the row input connector J138_IN is now a 11-pin connector which has two additional, unused row inputs on pins 10 and 11.
+
+Data East, System 11 and Whitestar/S.A.M. games are connected via the "pin bender's hat".
+
 ## WPC Connectors
 The PCBs from v1.1 onwards feature footprints for all 6 of the WPC lamp matrix connectors. However, most pinball machines do not use all of them, so you only need to populate the board accordingly.
 
