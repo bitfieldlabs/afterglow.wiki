@@ -160,7 +160,7 @@ The current firmware uses following switch assignment:
 Software configuration is done with the [Afterglow Configuration Tool](https://github.com/smyp/afterglow/wiki/Configuration-Software).
 
 # LEDs
-The board has been tested with the cheapest China LEDs which contain only a LED plus a resistor.
+As any anti-flickering features (components) in the LEDs may interfere with the fast PWM operation, it is suggested to use the simplest possible LED lamps. The board has been tested with the cheapest China LEDs which contain only a LED (or two) plus a resistor.
 
 ![Cheap china LED](https://github.com/smyp/afterglow/blob/master/docu/images/china_led.jpg)
 
