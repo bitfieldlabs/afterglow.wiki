@@ -145,8 +145,8 @@ The DIP switch (SW1) is used for basic configuration.
 ## PCB version 3.0
 The current firmware uses following switch assignment:
 1. Switch 1 is used to enable test mode. In test mode some test patterns are played in a loop.
-2. Switch 2 is used to select the LED frequency. Switch off chooses 400Hz, on chooses 1kHz. While the faster frequency may reduce flicker, it is also slightly less bright.
-2. Switch 3 is used to select the brightness mapping between logarithmic (off) and linear (on).
+2. TBD
+2. TBD
 4. Switch 4 enables pass-through mode. In this mode the input is replicated on the output directly.
 
 ## PCB versions 1.5 and below
