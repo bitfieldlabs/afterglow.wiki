@@ -1,3 +1,6 @@
+# v3.0
+The BOM for this board is committed to the [repository](https://github.com/bitfieldlabs/afterglow/blob/master/afterglow_pcb_v30/afterglow_bom.csv).
+
 # v2.1 (Whitestar)
 The Afterglow S.A.M./Whitestar BOM is [here in the repository](https://github.com/bitfieldlabs/afterglow/blob/master/afterglow_whitestar_pcb_v21/gerber/afterglow_whitestar_cpl_jlc.csv).
 
