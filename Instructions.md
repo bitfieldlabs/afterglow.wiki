@@ -145,7 +145,7 @@ The DIP switch (SW1) is used for basic configuration.
 ## PCB version 3.0
 The current firmware uses following switch assignment:
 1. Switch 1 is used to enable test mode. In test mode some test patterns are played in a loop.
-2. Switch 2 enables replay mode. In this mode a previously recorded pattern is replayed in a loop. In order to start a new recording you need to power up the device with both switch 1 (test mode) and switch 2 (replay mode) active. The required flash memory will be prepared at startup, this may take some seconds. Afterwards recording is ready (status LED blinking quickly). The recording is started by deactivating switch 1 while keeping switch 2 active. The recording takes about 64s, after that replay mode will be activated automatically.
+2. Switch 2 enables replay mode. In this mode a previously recorded pattern is replayed in a loop. Check [the replay page](https://github.com/bitfieldlabs/afterglow/wiki/Replay-Mode) for recording instructions.
 2. TBD
 4. Switch 4 enables pass-through mode. In this mode the input is replicated on the output directly.
 
