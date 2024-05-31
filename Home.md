@@ -2,11 +2,7 @@
 
 **AFTERGLOW** is a WPC pinball machine extension board that aims at softening the hard light on/off transitions that result from replacing the original incandescent bulbs with LEDs.
 
-The brain of the board is a [Arduino nano](https://store.arduino.cc/arduino-nano). It samples the original lamp matrix from the WPC Power Driver Board using two parallel to serial shift registers.
-
-The basic principle involves resampling of the original lamp matrix signals at 4kHz. This allows for PWM LED dimming with 3 bits (8 brightness steps).
-
-The resampled signal is output via serial to parallel shift registers and driven by 16 MOSFETs.
+The basic principle involves resampling of the original lamp matrix signals at a higher frequency. This allows for PWM LED dimming with a certain number of brightness steps.
 
 A [short video](https://vimeo.com/248579242) demonstrates the effect in my Whitewater pinball machine. Another video shows a [side-by-side comparison](https://vimeo.com/249306605) with the original WPC driver.
 
