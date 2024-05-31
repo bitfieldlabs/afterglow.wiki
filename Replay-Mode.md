@@ -6,15 +6,28 @@ Here is a video of the replay mode:
 
 [![Replay mode demonstration video](https://i.vimeocdn.com/video/735247701_260x146.jpg)](https://vimeo.com/297542383)
 
-## Enabling Replay Mode
+## Boards v3.x
+
+### Enabling Replay Mode
+
+Replay mode is enabled by activating DIP switch S2.
+
+### Recording Data
+
+In order to start a new recording you need to power up the device with both switch S1 (test mode) and switch S2 (replay mode) active. The required flash memory will be prepared at startup, this may take some seconds. Afterwards recording is ready (status LED blinking quickly). The recording is started by deactivating switch 1 while keeping switch 2 active. The recording takes about 64s, after that replay mode will be activated automatically.
+
+## Boards v1.x and v2.x
+
+### Enabling Replay Mode
 
 To enable replay mode, both the test mode switch (S1) and the replay mode switch (S2) need to be active (see [test mode configuration description](https://github.com/smyp/afterglow/wiki/Instructions#Test-Mode-Configuration)). The firmware on the afterglow's Arduino needs to be compiled with the replay mode enabled and it needs to contain the recorded lamp data.
 
-## Recording Data
+### Recording Data
+
 
 The data can be recorded e.g. using [PinMAME](https://sourceforge.net/projects/pinmame/). There is a [patch](https://github.com/smyp/afterglow/blob/master/pinmame_replay/afterglow_replay_dump.patch) in this repository which dumps the data from pinmame. I have used it to dump attract mode data from various wpc machines.
 
-## Compiling the Firmware
+### Compiling the Firmware
 
 The recorded data must be stored in the data section in the [Arduino sketch](https://github.com/smyp/afterglow/blob/master/afterglow_arduino/afterglow_arduino.ino). There's a data variable called _kLampReplay_ which contains all recorded data:
 
