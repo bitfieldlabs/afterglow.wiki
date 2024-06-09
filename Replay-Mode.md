@@ -14,7 +14,7 @@ Replay mode is enabled by activating DIP switch S2.
 
 ### Recording Data
 
-In order to start a new recording you need to power up the device with both switch S1 (test mode) and switch S2 (replay mode) active. The required flash memory will be prepared at startup, this may take some seconds. Afterwards recording is ready (status LED blinking quickly). The recording is started by deactivating switch 1 while keeping switch 2 active. The recording takes about 64s, after that replay mode will be activated automatically.
+In order to start a new recording you need to power up the device with both switch S1 (test mode) and switch S2 (replay mode) active. The required flash memory will be prepared at startup, this may take some seconds. Afterwards recording is ready (status LED blinking quickly). The recording is started by deactivating switch 1 while keeping switch 2 active. The recording takes about two minutes, after that replay mode will be activated automatically.
 
 ## Boards v1.x and v2.x
 
