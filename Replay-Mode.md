@@ -16,6 +16,14 @@ Replay mode is enabled by activating DIP switch S2.
 
 In order to start a new recording you need to power up the device with both switch S1 (test mode) and switch S2 (replay mode) active. The required flash memory will be prepared at startup, this may take some seconds. Afterwards recording is ready (status LED blinking quickly). The recording is started by deactivating switch 1 while keeping switch 2 active. The recording takes about two minutes, after that replay mode will be activated automatically.
 
+### Flashing pre-recorded data
+
+You can flash pre-recorded data to your device using [picotool](https://github.com/raspberrypi/picotool):
+
+`picotool load ripleys.bin -o 0x10040000`
+
+Some example data can be found in the firmware's [replay folder](https://github.com/bitfieldlabs/afterglow/tree/master/afterglow_rp2040_firmware/replay). Make sure to unzip the data first!
+
 ## Boards v1.x and v2.x
 
 ### Enabling Replay Mode
