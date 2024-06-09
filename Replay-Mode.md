@@ -16,6 +16,14 @@ Replay mode is enabled by activating DIP switch S2.
 
 In order to start a new recording you need to power up the device with both switch S1 (test mode) and switch S2 (replay mode) active. The required flash memory will be prepared at startup, this may take some seconds. Afterwards recording is ready (status LED blinking quickly). The recording is started by deactivating switch 1 while keeping switch 2 active. The recording takes about two minutes, after that replay mode will be activated automatically.
 
+### Dumping recorded data
+
+You can download recorded data from your device to a file using (https://github.com/raspberrypi/picotool), which is likely already part of your raspberry pico toolchain installation:
+
+`picotool save -r 0x10040000 0x103c4000 recording.bin`
+
+This can be useful for debugging purposes or for flashing it for replay to other devices.
+
 ### Flashing pre-recorded data
 
 You can flash pre-recorded data to your device using [picotool](https://github.com/raspberrypi/picotool):
