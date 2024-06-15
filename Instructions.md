@@ -22,7 +22,7 @@
   * [Mounting](#mounting-2)
 - [Fuse](#fuse)
 - [Firmware Upload](#firmware-upload)
-- [Test Mode Configuration](#test-mode-configuration)
+- [Basic Feature Configuration](#basic-feature-configuration)
 - [LEDs](#leds)
 - [Incandescents](#incandescents)
 - [Pinball Machines](#pinball-machines)
@@ -137,7 +137,7 @@ The firmware of the Arduino can be uploaded with the [Afterglow Configuration To
 
 Alternatively, the Arduino firmware can be uploaded with the [Arduino IDE](https://www.arduino.cc/en/Main/Software). You need to connect the Arduino on the afterglow board with your PC via a mini USB cable. Use the [newest sketch](https://github.com/smyp/afterglow/blob/master/afterglow_arduino/afterglow_arduino.ino) from the repository.
 
-# Test Mode Configuration
+# Basic Feature Configuration
 The DIP switch (SW1) is used for basic configuration.
 
 ![Config Switch](https://github.com/smyp/afterglow/blob/master/docu/images/config_switch.jpg) 
@@ -146,7 +146,7 @@ The DIP switch (SW1) is used for basic configuration.
 The current firmware uses following switch assignment:
 1. Switch 1 is used to enable test mode. In test mode some test patterns are played in a loop.
 2. Switch 2 enables replay mode. In this mode a previously recorded pattern is replayed in a loop. Check [the replay page](https://github.com/bitfieldlabs/afterglow/wiki/Replay-Mode) for recording instructions.
-2. TBD
+3. Switch 3 actives the smart mode. In this mode the board tries to identify lamp types, shorts and other lamp matrix behavior and automatically adjust the configuration accordingly.
 4. Switch 4 enables pass-through mode. In this mode the input is replicated on the output directly.
 
 ## PCB versions 1.5 and below
