@@ -4,7 +4,7 @@
 Current board version is **v3.0g**. Older revisions may have some limitations. Check the [board revisions](https://github.com/smyp/afterglow/wiki/Board-Revisions) page.
 
 # Assembly
-This board should be produced and populated in a factory. Some components like the RP2040 microprocessor are very hard to solder by hand. The 
+This board should be produced and populated in a factory. Some components like the RP2040 microprocessor are very hard to solder by hand. 
 
 # Connectors
 
