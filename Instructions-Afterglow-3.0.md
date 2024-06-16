@@ -1,0 +1,1 @@
+# Instructions for board revisions 3.x
