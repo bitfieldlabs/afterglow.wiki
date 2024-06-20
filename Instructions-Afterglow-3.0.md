@@ -95,5 +95,3 @@ Support for 3.x boards is somewhat limited at the moment.
 
 # Incandescents
 The MOSFETs on the board are powerful enough to drive incandescent bulbs too. A test with all legacy bulbs shows a power consumption of about 0.1A at 18V per bulb when it is fully driven. However, it is **not recommended** to have more than half of the lamp matrix populated with incandescents.
-
-![Afterglow 1.0 driving incandescent lamps](https://github.com/smyp/afterglow/blob/master/docu/images/pcb_v10_inc.jpg)
