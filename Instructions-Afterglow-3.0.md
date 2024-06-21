@@ -53,13 +53,11 @@ There is also a 3D printable PCB holder made by biglouie on [Thingiverse](https:
 # System 11 Installation
 ## Connections
 The Afterglow board can be hooked between the System 11 CPU Board and the Interconnect Board. This way the lamps remain connected to the Interconnect Board. 18V power can be taken from the 1J4 and 1J5 connectors of the CPU board.
-![Afterglow Sys11 Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_installation_sys11.svg)
+
 
 # Data East Installation
 ## Connections
 The Afterglow board can be connected directly to the Data East CPU board connectors CN6 (rows), CN7 (columns), CN4 (+18V) and CN5 (GND). For the output two adapter cables must be prepared.
-
-![Afterglow DE Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_installation_data_east.svg)
 
 
 ## Mounting
@@ -73,7 +71,7 @@ Installation in a Whitestar game is straightforward as power is available on the
 
 ## Mounting
 The board should fit right on the unused sockets in the backbox left to the PDB.
-![Afterglow Whitestar Mounting](https://github.com/smyp/afterglow/blob/master/docu/images/ag_whitestar_mounting.jpg)
+
 
 # Fuse
 
