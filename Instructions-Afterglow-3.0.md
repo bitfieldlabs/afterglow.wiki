@@ -1,3 +1,30 @@
+* [Instructions for board revisions 3.x](#instructions-for-board-revisions-3x)
+* [Important Notes](#important-notes)
+* [Assembly](#assembly)
+* [Hats](#hats)
+* [Connectors](#connectors)
+   * [WPC](#wpc)
+   * [WPC PDB to afterglow cable](#wpc-pdb-to-afterglow-cable)
+   * [Non WPC](#non-wpc)
+   * [Power](#power)
+* [WPC Installation](#wpc-installation)
+   * [Connections](#connections)
+   * [Mounting](#mounting)
+* [System 11 Installation](#system-11-installation)
+   * [Connections](#connections-1)
+* [Data East Installation](#data-east-installation)
+   * [Connections](#connections-2)
+   * [Mounting](#mounting-1)
+* [Stern Whitestar Installation](#stern-whitestar-installation)
+   * [Connections](#connections-3)
+   * [Mounting](#mounting-2)
+* [Fuse](#fuse)
+* [Firmware Upload](#firmware-upload)
+* [Basic Feature Configuration](#basic-feature-configuration)
+   * [Software configuration](#software-configuration)
+* [Incandescents](#incandescents)
+
+
 # Instructions for board revisions 3.x
 
 # Important Notes
