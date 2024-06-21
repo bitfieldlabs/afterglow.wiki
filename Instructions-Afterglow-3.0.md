@@ -60,16 +60,16 @@ The Afterglow board can be hooked between the System 11 CPU Board and the Interc
 The Afterglow board can be connected directly to the Data East CPU board connectors CN6 (rows), CN7 (columns), CN4 (+18V) and CN5 (GND). For the output two adapter cables must be prepared.
 
 ![Afterglow DE Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_installation_data_east.svg)
-![Populated v1.1 board](https://github.com/smyp/afterglow/blob/master/docu/images/data_east_installation_1.jpg)
+
 
 ## Mounting
 The Afterglow board can be easily mounted at the right side of the backbox.
-![Populated v1.1 board](https://github.com/smyp/afterglow/blob/master/docu/images/data_east_installation_2.jpg)
+
 
 # Stern Whitestar Installation
 ## Connections
 Installation in a Whitestar game is straightforward as power is available on the lamp column and row connectors (J13 and J12) on the power driver board. Note that the two power lines are unused on the original connectors.
-![Afterglow Whitestar Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_installation_whitestar.svg)
+
 
 ## Mounting
 The board should fit right on the unused sockets in the backbox left to the PDB.
@@ -86,7 +86,7 @@ The RP2040 firmware can be uploaded by putting the chip in firmware update mode.
 # Basic Feature Configuration
 The DIP switch (SW1) is used for basic configuration.
 
-![Config Switch](https://github.com/smyp/afterglow/blob/master/docu/images/config_switch.jpg) 
+![Config Switch](https://github.com/smyp/afterglow/blob/master/docu/images/ag_30_dip.jpg) 
 
 The current firmware uses following switch assignment:
 1. Switch 1 is used to enable test mode. In test mode some test patterns are played in a loop.
