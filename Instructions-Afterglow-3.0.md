@@ -75,7 +75,7 @@ The board should fit right on the unused sockets in the backbox left to the PDB.
 
 # Fuse
 
-I propose to use a 250V 2A slow fuse. 
+Use 250V 2A slow fuses for F1 and F2. F1 only needs to be populated when using +18V from the column input instead of providing +18V on the power connector J3.
 
 # Firmware Upload
 
