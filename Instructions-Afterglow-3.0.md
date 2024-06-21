@@ -55,7 +55,7 @@ The Afterglow board needs to be connected to the WPC Power Driver Board with the
 The easiest location to mount the Afterglow Board is at the bottom of the backbox. This avoids having extensions for the lamp connectors.
 There is also a 3D printable PCB holder made by biglouie on [Thingiverse](https://www.thingiverse.com/thing:4724480).
 
-![Afterglow Connections](https://github.com/smyp/afterglow/blob/master/docu/ag_30_installed_wpc.jpg)
+![Afterglow Mounting](https://github.com/smyp/afterglow/blob/master/docu/images/ag_30_installed_wpc.jpg)
 
 # System 11 Installation
 ## Connections
