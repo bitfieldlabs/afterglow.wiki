@@ -40,6 +40,8 @@ Data East, System 11 and Whitestar/S.A.M. games are connected via the "pin bende
 
 The Afterglow 3.x boards can use the +18V from the column connector (_J138 IN_). This allows for using a simple ground only connection to the PDB board. Do not connect the "+" pin on the +/-18V connector when powering the board like this!
 
+⚠ When installed in Stern Whitestar or S.A.M. games the power cannot be taken from the columns! Use the J3 power connector to feed +18V instead.
+
 The board can still be powered directly from a 18V source. When doing this, remove the F1 fuse in order to cut the power input from the columns.<br/>
 **You still need to connect ground (- pin of the +/-18V connector) to the power driver board!**
 
