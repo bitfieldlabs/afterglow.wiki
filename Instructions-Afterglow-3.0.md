@@ -13,7 +13,7 @@ This board should be produced and populated in a factory. Some components like t
 Afterglow 3.x feature support for hats in order to extend the functionality of the board. In this picture you can see the pin bender's hat for System 11, Data East and Whitestar connection on the left side and the debugger's hat on the right side:
 
 
-![Afterglow 3.0g hats](https://github.com/smyp/afterglow/blob/master/docu/images/ag_30g_hats.jpg)
+![Afterglow 3.0g hats](https://github.com/smyp/afterglow/blob/master/docu/images/ag_30_hats.jpg)
 
 # Connectors
 
