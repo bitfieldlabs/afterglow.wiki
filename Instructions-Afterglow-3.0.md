@@ -33,7 +33,7 @@ The length is approximately 30cm.
 ![Afterglow Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_3_cables_wpc.svg)
 
 ## Non WPC
-Data East, System 11 and Whitestar/S.A.M. games are connected via the "pin bender's hat". Your pinball machine's original connectors can be used directly with this hat.
+Data East, System 11 and Whitestar/S.A.M. games are connected via the "pin bender's hat". Your pinball machine's original connectors plug directly to this hat.
 
 
 ## Power
