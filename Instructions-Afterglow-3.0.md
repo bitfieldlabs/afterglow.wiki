@@ -63,6 +63,7 @@ There is also a 3D printable PCB holder made by biglouie on [Thingiverse](https:
 ## Connections
 The Afterglow board can be hooked between the System 11 CPU Board and the Interconnect Board. This way the lamps remain connected to the Interconnect Board. 18V power can be taken from the 1J4 and 1J5 connectors of the CPU board.
 
+![Afterglow Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_3_installation_sys11.svg)
 
 # Data East Installation
 ## Connections
