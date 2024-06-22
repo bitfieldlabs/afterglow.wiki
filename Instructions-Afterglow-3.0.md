@@ -53,6 +53,15 @@ The length is approximately 30-40cm.
 
 ![Afterglow Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_3_cables_de.svg)
 
+### Stern Whitestar and S.A.M. PDB board to afterglow cable
+In order to connect the afterglow board to the Stern Whitestar and S.A.M. PDB board you need to assemble two connector cables:
+1. One 10 pin .156" to 9 pin .156" cable
+2. One 12 pin .156" to 11 pin .1" cable
+
+The length is approximately 40cm.
+
+![Afterglow Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_3_cables_whitestar.svg)
+
 ## Power
 
 The Afterglow 3.x boards can use the +18V from the column connector (_J138 IN_). This allows for using a simple ground only connection to the PDB board. Do not connect the "+" pin on the +/-18V connector when powering the board like this!
