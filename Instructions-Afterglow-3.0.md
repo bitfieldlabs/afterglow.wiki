@@ -30,7 +30,20 @@ In order to connect the afterglow board to the WPC power driver board you need t
 
 The length is approximately 30-40cm.
 
+Ground can be connected to any free pin on J103. If +18V is not taken from columns it can be connected to the corresponding test point on the PDB.
+
 ![Afterglow Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_3_cables_wpc.svg)
+
+### WPC-95 PDB to afterglow cable
+In order to connect the afterglow board to the WPC power driver board you need to assemble two connector cables:
+1. One 9 pin .156" to 9 pin .156" cable
+2. One 9 pin .1" to 11 pin .1" cable
+
+The length is approximately 30-40cm.
+
+Ground can be connected to any free pin on J136 or J137. If +18V is not taken from columns it can be connected to the corresponding test point on the PDB.
+
+![Afterglow Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_3_cables_wpc95.svg)
 
 ## Non WPC
 Data East, System 11 and Whitestar/S.A.M. games are connected via the "pin bender's hat". Your pinball machine's original connectors plug directly to this hat.
