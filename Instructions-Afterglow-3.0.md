@@ -23,7 +23,7 @@ The PCB v3.0 allows to connect WPC machines directly on the PCB. See instruction
 
 All 3.x PCBs feature footprints for all 6 of the WPC lamp matrix connectors. No connector hat is required for WPC-89 and WPC-95 games.
 
-## WPC PDB to afterglow cable
+### WPC PDB to afterglow cable
 In order to connect the afterglow board to the WPC power driver board you need to assemble two connector cables:
 1. One 9 pin .156" to 9 pin .156" cable
 2. One 9 pin .1" to 11 pin .1" cable
