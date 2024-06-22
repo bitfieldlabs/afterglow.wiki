@@ -8,6 +8,7 @@ Current board version is **v3.0g**. Older revisions may have some limitations. C
 
 # Assembly
 This board should be produced and populated in a factory. Some components like the RP2040 microprocessor are very hard to solder by hand. 
+For [JLCPBC](https://jlcpcb.com/) there are BOM and Pick&Place files provided in the [gerber folder](https://github.com/bitfieldlabs/afterglow/tree/master/afterglow_pcb_v30/gerber).
 
 # Hats
 Afterglow 3.x feature support for hats in order to extend the functionality of the board. In this picture you can see the pin bender's hat for System 11, Data East and Whitestar connection on the left side and the debugger's hat on the right side:
