@@ -28,6 +28,12 @@ There is also a 3D printable PCB holder made by biglouie on [Thingiverse](https:
 
 ![Afterglow Mounting](https://github.com/smyp/afterglow/blob/master/docu/images/ag_30_installed_wpc.jpg)
 
+# WPC-95 Installation
+## Connections
+This is analog to the WPC-89 installation, just with some changed connector naming and placement.
+
+![Afterglow Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_3_installation_wpc.svg)
+
 # System 11 Installation
 ## Connections
 🎩 You need a Pinbender hat in order to connect the System 11 output to the Afterglow 3 board!
