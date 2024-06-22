@@ -44,6 +44,14 @@ The length is approximately 30-40cm.
 
 ![Afterglow Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_3_cables_sys11.svg)
 
+### Data East CPU board to afterglow cable
+In order to connect the afterglow board to the Data East CPU board you need to assemble two connector cables:
+1. One 9 pin .156" to 9 pin .156" cable
+2. One 9 pin .156" to 11 pin .1" cable
+
+The length is approximately 30-40cm.
+
+![Afterglow Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_3_cables_de.svg)
 
 ## Power
 
