@@ -15,7 +15,7 @@ Afterglow 3.x feature support for hats in order to extend the functionality of t
 
 ![Afterglow 3.0g hats](https://github.com/smyp/afterglow/blob/master/docu/images/ag_30_hats.jpg)
 
-# Connectors
+# Connector Cables
 
 ## WPC
 
