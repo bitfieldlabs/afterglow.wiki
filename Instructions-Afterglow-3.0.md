@@ -55,6 +55,8 @@ In order to connect the afterglow board to the System 11 CPU board you need to a
 
 The length is approximately 30-40cm.
 
+Power can be taken from The J4 and J5 connectors on the CPU board.
+
 ![Afterglow System 11 Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_3_cables_sys11.svg)
 
 ### Data East CPU board to afterglow cable
@@ -63,6 +65,8 @@ In order to connect the afterglow board to the Data East CPU board you need to a
 2. One 9 pin .156" to 11 pin .1" cable
 
 The length is approximately 30-40cm.
+
+Power can be taken from The CN4 and CN5 connectors on the CPU board.
 
 ![Afterglow Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_3_cables_de.svg)
 
