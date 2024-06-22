@@ -68,6 +68,9 @@ The board should fit right on the unused sockets in the backbox left to the PDB.
 
 
 # Connector Cables
+For all games two cables connecting the column and row signals to the Afterglow board plus a power cable need to be prepared.
+
+Use around AWG 22 for signal cables (columns and rows) and AWG 18 for power cables. Also use AWG 18 for the column connector if you want to use +18V from the columns.
 
 ## WPC
 
