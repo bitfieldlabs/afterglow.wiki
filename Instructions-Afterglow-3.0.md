@@ -26,14 +26,23 @@ All 3.x PCBs feature footprints for all 6 of the WPC lamp matrix connectors. No 
 ## WPC PDB to afterglow cable
 In order to connect the afterglow board to the WPC power driver board you need to assemble two connector cables:
 1. One 9 pin .156" to 9 pin .156" cable
-2. One 9 pin .1" to 9 pin .1" cable
+2. One 9 pin .1" to 11 pin .1" cable
 
-The length is approximately 30cm.
+The length is approximately 30-40cm.
 
 ![Afterglow Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_3_cables_wpc.svg)
 
 ## Non WPC
 Data East, System 11 and Whitestar/S.A.M. games are connected via the "pin bender's hat". Your pinball machine's original connectors plug directly to this hat.
+
+### System 11 CPU board to afterglow cable
+In order to connect the afterglow board to the System 11 CPU board you need to assemble two connector cables:
+1. One 9 pin .156" to 9 pin .156" cable
+2. One 9 pin .156" to 11 pin .1" cable
+
+The length is approximately 30-40cm.
+
+![Afterglow Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_3_cables_sys11.svg)
 
 
 ## Power
