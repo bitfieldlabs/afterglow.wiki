@@ -15,7 +15,7 @@ Afterglow 3.x feature support for hats in order to extend the functionality of t
 
 ![Afterglow 3.0g hats](https://github.com/smyp/afterglow/blob/master/docu/images/ag_30_hats.jpg)
 
-# WPC Installation
+# WPC-89 Installation
 ## Connections
 The Afterglow board needs to be connected to the WPC Power Driver Board with the two cables described above.
 **All** lamp connectors (J133-J138) must be connected to the Afterglow Board. Do not leave Lamp connectors connected to the WPC PPD!
