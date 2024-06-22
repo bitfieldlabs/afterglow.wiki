@@ -30,7 +30,7 @@ There is also a 3D printable PCB holder made by biglouie on [Thingiverse](https:
 
 # System 11 Installation
 ## Connections
-⚠ You need a Pinbender hat in order to connect the System 11 output to the Afterglow 3 board!
+🎩 You need a Pinbender hat in order to connect the System 11 output to the Afterglow 3 board!
 
 The Afterglow board can be hooked between the System 11 CPU Board and the Interconnect Board. This way the lamps remain connected to the Interconnect Board. 18V power can be taken from the 1J4 and 1J5 connectors of the CPU board.
 
@@ -38,7 +38,7 @@ The Afterglow board can be hooked between the System 11 CPU Board and the Interc
 
 # Data East Installation
 ## Connections
-⚠ You need a Pinbender hat in order to connect the Data East output to the Afterglow 3 board!
+🎩 You need a Pinbender hat in order to connect the Data East output to the Afterglow 3 board!
 
 The Afterglow board can be connected directly to the Data East CPU board connectors CN6 (rows), CN7 (columns), CN4 (+18V) and CN5 (GND). For the output two adapter cables must be prepared.
 
@@ -49,7 +49,7 @@ The Afterglow board can be easily mounted at the right side of the backbox.
 
 # Stern Whitestar Installation
 ## Connections
-⚠ You need a Pinbender hat in order to connect the Whitestar/S.A.M. output to the Afterglow 3 board!
+🎩 You need a Pinbender hat in order to connect the Whitestar/S.A.M. output to the Afterglow 3 board!
 
 Installation in a Whitestar game is straightforward as power is available on the lamp column and row connectors (J13 and J12) on the power driver board. Note that the two power lines are unused on the original connectors.
 
