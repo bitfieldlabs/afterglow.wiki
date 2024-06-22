@@ -32,7 +32,7 @@ There is also a 3D printable PCB holder made by biglouie on [Thingiverse](https:
 ## Connections
 This is analog to the WPC-89 installation, just with some changed connector naming and placement.
 
-![Afterglow Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_3_installation_wpc.svg)
+![Afterglow Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_3_installation_wpc95.svg)
 
 # System 11 Installation
 ## Connections
