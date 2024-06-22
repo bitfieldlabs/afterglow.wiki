@@ -40,8 +40,9 @@ The Afterglow board can be hooked between the System 11 CPU Board and the Interc
 ## Connections
 🎩 You need a Pinbender hat in order to connect the Data East output to the Afterglow 3 board!
 
-The Afterglow board can be connected directly to the Data East CPU board connectors CN6 (rows), CN7 (columns), CN4 (+18V) and CN5 (GND). For the output two adapter cables must be prepared.
+The Afterglow board can be connected directly to the Data East CPU board connectors CN6 (rows), CN7 (columns), CN4 (+18V) and CN5 (GND). The output connects directly to the Pinbender hat.
 
+![Afterglow Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_3_installation_de.svg)
 
 ## Mounting
 The Afterglow board can be easily mounted at the right side of the backbox.
