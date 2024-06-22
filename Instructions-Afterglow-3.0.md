@@ -53,6 +53,7 @@ The Afterglow board can be easily mounted at the right side of the backbox.
 
 Installation in a Whitestar game is straightforward as power is available on the lamp column and row connectors (J13 and J12) on the power driver board. Note that the two power lines are unused on the original connectors.
 
+![Afterglow Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_3_installation_whitestar.svg)
 
 ## Mounting
 The board should fit right on the unused sockets in the backbox left to the PDB.
