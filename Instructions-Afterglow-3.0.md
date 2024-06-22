@@ -32,10 +32,10 @@ The length is approximately 30-40cm.
 
 Ground can be connected to any free pin on J103. If +18V is not taken from columns it can be connected to the corresponding test point on the PDB.
 
-![Afterglow Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_3_cables_wpc.svg)
+![Afterglow WPC Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_3_cables_wpc.svg)
 
 ### WPC-95 PDB to afterglow cable
-In order to connect the afterglow board to the WPC power driver board you need to assemble two connector cables:
+In order to connect the afterglow board to the WPC-95 power driver board you need to assemble two connector cables:
 1. One 9 pin .156" to 9 pin .156" cable
 2. One 9 pin .1" to 11 pin .1" cable
 
@@ -43,7 +43,7 @@ The length is approximately 30-40cm.
 
 Ground can be connected to any free pin on J136 or J137. If +18V is not taken from columns it can be connected to the corresponding test point on the PDB.
 
-![Afterglow Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_3_cables_wpc95.svg)
+![Afterglow WPC-95 Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_3_cables_wpc95.svg)
 
 ## Non WPC
 Data East, System 11 and Whitestar/S.A.M. games are connected via the "pin bender's hat". Your pinball machine's original connectors plug directly to this hat.
@@ -55,7 +55,7 @@ In order to connect the afterglow board to the System 11 CPU board you need to a
 
 The length is approximately 30-40cm.
 
-![Afterglow Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_3_cables_sys11.svg)
+![Afterglow System 11 Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_3_cables_sys11.svg)
 
 ### Data East CPU board to afterglow cable
 In order to connect the afterglow board to the Data East CPU board you need to assemble two connector cables:
@@ -73,7 +73,7 @@ In order to connect the afterglow board to the Stern Whitestar and S.A.M. PDB bo
 
 The length is approximately 40cm.
 
-![Afterglow Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_3_cables_whitestar.svg)
+![Afterglow Data East Connections](https://github.com/smyp/afterglow/blob/master/docu/afterglow_3_cables_whitestar.svg)
 
 ## Power
 
