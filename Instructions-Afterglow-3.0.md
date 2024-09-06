@@ -11,10 +11,16 @@ This board should be produced and populated in a factory. Some components like t
 For [JLCPBC](https://jlcpcb.com/) there are BOM and Pick&Place files provided in the [gerber folder](https://github.com/bitfieldlabs/afterglow/tree/master/afterglow_pcb_v30/gerber).
 
 # Hats
-Afterglow 3.x feature support for hats in order to extend the functionality of the board. In this picture you can see the pin bender's hat for System 11, Data East and Whitestar connection on the left side and the debugger's hat on the right side:
+Afterglow 3.x feature support for hats in order to extend the functionality of the board.
 
+In this picture you can see the pin bender's hat for System 11, Data East and Whitestar connection on the left side and the debugger's hat on the right side:
 
 ![Afterglow 3.0g hats](https://github.com/smyp/afterglow/blob/master/docu/images/ag_30_hats.jpg)
+
+
+## The pin bender hat
+Note that v1.0 has a bug and creates a short between the i2c serial data line (SDA) and ground. This stops the RP2040 from working properly and freezes the afterglow board completely. This bug is fixed in v1.1. If you have v1.0 boards you can fix them by cutting the ground trace which connects the upper right pin of J8 to the ground pin on J4 on the bottom side of the PCB.
+
 
 # WPC-89 Installation
 ## Connections
