@@ -19,7 +19,7 @@ In this picture you can see the pin bender's hat for System 11, Data East and Wh
 
 
 ## The pin bender hat
-Note that v1.0 has a bug and creates a short between the i2c serial data line (SDA) and ground. This stops the RP2040 from working properly and freezes the afterglow board completely. This bug is fixed in v1.1. If you have v1.0 boards you can fix them by cutting the ground trace which connects the upper right pin of J8 to the ground pin on J4 on the bottom side of the PCB.
+Note that v1.0 has a bug and creates a short between the i2c serial data line (SDA) and ground. This stops the RP2040 from working properly and freezes the afterglow board completely. This bug is fixed in v1.1. If you have v1.0 boards you can fix them by cutting the ground trace which connects the upper right pin of J8 to the ground pin on J4 on the bottom side of the PCB. Or just remove the upper right pin of J8 entirely.
 
 
 # WPC-89 Installation
