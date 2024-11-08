@@ -161,7 +161,7 @@ The RP2040 firmware can be uploaded by putting the chip in firmware update mode.
 
 When powered, the POWER LED should always be on.
 
-The status LED is indicating the device's current status:
+The STATUS LED is indicating the device's current status:
 * Off: No input detected, initialization mode
 * Always On: Valid input detected, everything ok
 * Slow blinking (1Hz): Test mode, replay mode, pass-through
