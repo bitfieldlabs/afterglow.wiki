@@ -5,7 +5,6 @@ Current board version is **v3.0g**. Older revisions may have some limitations. C
 
 ![Afterglow 3.0g](https://github.com/smyp/afterglow/blob/master/docu/images/ag_30g.jpg)
 
-
 # Assembly
 This board should be produced and populated in a factory. Some components like the RP2040 microprocessor are very hard to solder by hand. 
 For [JLCPBC](https://jlcpcb.com/) there are BOM and Pick&Place files provided in the [gerber folder](https://github.com/bitfieldlabs/afterglow/tree/master/afterglow_pcb_v30/gerber).
@@ -157,6 +156,17 @@ Use 250V 2A slow fuses for F1 and F2. F1 only needs to be populated when using +
 # Firmware Upload
 
 The RP2040 firmware can be uploaded by putting the chip in firmware update mode. This is achieved by pressing the boot select button (SW2, next to the USB port) when powering the board. A mass storage device will appear on your computer (connected via USB). Copy the UF2 firmware binary [provided in the repository](https://github.com/bitfieldlabs/afterglow/tree/master/afterglow_rp2040_firmware/firmware_binary_uf2) to this drive. The chip will reboot automatically and run the new firmware.
+
+# Status LED
+
+When powered, the POWER LED should always be on.
+
+The status LED is indicating the device's current status:
+* Off: No input detected, initialization mode
+* Always On: Valid input detected, everything ok
+* Slow blinking (1Hz): Test mode, replay mode, pass-through
+* Fast blinking: Recording mode
+* Very fast blinking: Invalid input detected
 
 # Basic Feature Configuration
 The DIP switch (SW1) is used for basic configuration.
