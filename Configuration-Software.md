@@ -15,7 +15,7 @@ Download from above, unzip and have fun!
 ## <img src="https://github.com/KDE/breeze-icons/blob/master/icons/status/22/dropboxstatus-logo.svg" width="32"> Features
 The Afterglow configuration software allows for
 * Configuration of glow duration for each individual lamp
-* * Separate On/Off glow durations for afterglow 3.0
+  * Separate On/Off glow durations for afterglow 3.0
 * Configuration of maximum brightness for each individual lamp
 * Configuration of lamp delays (afterglow 3.0)
 * Reverting to default configuration
