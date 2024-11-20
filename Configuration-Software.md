@@ -7,6 +7,7 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/2/2b/Windows_logo_2012-Black.svg" width="32"> Windows Version 0.5: [Download](https://github.com/smyp/afterglow/raw/master/afterglow_config/binaries/win/afterglow_config_win_newest.zip)
 
 Afterglow 3.0 support was added with version 0.6.
+
 Whitestar board support was added with version 0.5.
 
 ## <img src="https://github.com/KDE/breeze-icons/blob/master/icons/devices/22/drive-harddisk-root.svg" width="32"> Installation
