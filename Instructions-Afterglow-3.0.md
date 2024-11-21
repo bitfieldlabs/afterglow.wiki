@@ -182,7 +182,7 @@ The current firmware uses following switch assignment:
 ## Software configuration
 Software configuration is done with the [Afterglow Configuration Tool](https://github.com/smyp/afterglow/wiki/Configuration-Software).
 
-Support for 3.x boards is somewhat limited at the moment.
+There is no firmware update support from the tool at the moment. Please follow the instructions given [here](https://github.com/bitfieldlabs/afterglow/wiki/Instructions-Afterglow-3.0#firmware-upload).
 
 # Incandescents
 The MOSFETs on the board are powerful enough to drive incandescent bulbs too. A test with all legacy bulbs shows a power consumption of about 0.1A at 18V per bulb when it is fully driven. However, it is **not recommended** to have more than half of the lamp matrix populated with incandescents.
