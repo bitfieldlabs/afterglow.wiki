@@ -22,6 +22,8 @@ You can download recorded data from your device to a file using (https://github.
 
 `picotool save -r 0x10040000 0x103c4000 recording.bin`
 
+Note that the device has to be put into BOOTSEL mode (firmware update mode) first by pressing the button SW2 and then powering the device.
+
 This can be useful for debugging purposes or for flashing it for replay to other devices.
 
 ### Flashing pre-recorded data
@@ -29,6 +31,8 @@ This can be useful for debugging purposes or for flashing it for replay to other
 You can flash pre-recorded data to your device using [picotool](https://github.com/raspberrypi/picotool):
 
 `picotool load ripleys.bin -o 0x10040000`
+
+Note that the device has to be put into BOOTSEL mode (firmware update mode) first by pressing the button SW2 and then powering the device.
 
 Some example data can be found in the firmware's [replay folder](https://github.com/bitfieldlabs/afterglow/tree/master/afterglow_rp2040_firmware/replay). Make sure to unzip the data first!
 
