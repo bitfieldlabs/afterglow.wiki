@@ -28,3 +28,4 @@ The Afterglow configuration software allows for
 * Configuration of lamp delays (afterglow 3.0)
 * Reverting to default configuration
 * Arduino firmware update (afterglow 1 and 2)
+* Download of recordings (afterglow 3.0)
