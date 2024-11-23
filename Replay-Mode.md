@@ -18,6 +18,10 @@ In order to start a new recording you need to power up the device with both swit
 
 ### Dumping recorded data
 
+#### Using the Afterglow Configuration Tool
+The easiest way to download recorded data from the board is using the [Afterglow Configuration Tool](https://github.com/bitfieldlabs/afterglow/wiki/Configuration-Software).
+
+#### Using picotool
 You can download recorded data from your device to a file using (https://github.com/raspberrypi/picotool), which is likely already part of your raspberry pico toolchain installation:
 
 `picotool save -r 0x10040000 0x103c4000 recording.bin`
