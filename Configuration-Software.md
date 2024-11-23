@@ -6,6 +6,8 @@
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/2/2b/Windows_logo_2012-Black.svg" width="32"> Windows Version 0.7: [Download](https://github.com/smyp/afterglow/raw/master/afterglow_config/binaries/win/afterglow_config_win_newest.zip)
 
+You can find older versions [here](https://github.com/bitfieldlabs/afterglow/tree/master/afterglow_config/binaries).
+
 # Changelog
 
 ## v0.7
