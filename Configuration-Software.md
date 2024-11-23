@@ -1,6 +1,5 @@
 # Afterglow Configuration Software
-
-![afterglow config tool](https://github.com/smyp/afterglow/blob/master/docu/images/afterglow_config.png "Afterglow Configuration Tool")
+![afterglow](https://github.com/smyp/afterglow/blob/master/docu/images/afterglow_config_0.7.png  "Afterglow Configuration Tool")
 
 ## <img src="https://github.com/KDE/breeze-icons/blob/master/icons/actions/16/edit-download.svg" width="32"> Download
 
