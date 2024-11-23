@@ -10,17 +10,12 @@ You can find older versions [here](https://github.com/bitfieldlabs/afterglow/tre
 
 # Changelog
 
-## v0.7
-* Adds recording download support for AG3
-
-## v0.6
-* Adds Afterglow 3.0 support
+* v0.7 - Adds recording download support for AG3
+* v0.6 - Adds Afterglow 3.0 support
   * Separate On/Off glow durations
   * Lamp delays
-* Bug fixes
-
-## v0.5
-Whitestar board support (afterglow 2).
+  * Bug fixes
+* v0.5 - Whitestar board support (afterglow 2).
 
 ## <img src="https://github.com/KDE/breeze-icons/blob/master/icons/devices/22/drive-harddisk-root.svg" width="32"> Installation
 Download from above, unzip and have fun!
