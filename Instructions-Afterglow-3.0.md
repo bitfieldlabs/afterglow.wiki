@@ -3,6 +3,10 @@
 # Important Notes
 Current board version is **v3.0g**. Older revisions may have some limitations. Check the [board revisions](https://github.com/smyp/afterglow/wiki/Board-Revisions) page.
 
+:boom: Board revisions up to 3.0g have wrong labeling of the input connectors:
+* `J135_IN - COLUMNS` should be `J138_IN - COLUMNS`
+* `J138_IN - ROWS` should be `J135_IN - ROWS`
+
 ![Afterglow 3.0g](https://github.com/smyp/afterglow/blob/master/docu/images/ag_30g.jpg)
 
 # Assembly
