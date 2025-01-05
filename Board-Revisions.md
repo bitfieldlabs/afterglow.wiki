@@ -10,6 +10,10 @@ Changes compared to previous boards include:
 * Optimized for easy and cheap production
 * Version 3.0g adds a current measurement resistor and amplifier
 
+:boom: Board revisions up to 3.0g have wrong labeling of the input connectors:
+* `J135_IN - COLUMNS` should be `J138_IN - COLUMNS`
+* `J138_IN - ROWS` should be `J135_IN - ROWS`
+
 ![afterglow](https://github.com/smyp/afterglow/blob/master/docu/images/ag_30_debug.jpg "Afterglow PCB v3.0 wearing a debug hat")
 
 # v1.5
