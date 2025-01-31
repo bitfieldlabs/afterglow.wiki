@@ -159,7 +159,7 @@ Use 250V 2A slow fuses for F1 and F2. F1 only needs to be populated when using +
 
 # Firmware Upload
 
-The RP2040 firmware can be uploaded by putting the chip in firmware update mode. This is achieved by pressing the boot select button (SW2, next to the USB port) when powering the board. A mass storage device will appear on your computer (connected via USB). Copy the UF2 firmware binary [provided in the repository](https://github.com/bitfieldlabs/afterglow/tree/master/afterglow_rp2040_firmware/firmware_binary_uf2) to this drive. The chip will reboot automatically and run the new firmware.
+The RP2040 firmware can be uploaded by putting the chip in firmware update mode. This is achieved by pressing the boot select button (SW2, next to the USB port) when powering the board. A mass storage device will appear on your computer (connected via USB). Copy the UF2 firmware binary [provided in the repository](https://github.com/bitfieldlabs/afterglow/raw/refs/heads/master/afterglow_rp2040_firmware/firmware_binary_uf2/afterglow_rp2040_latest.uf2) to this drive. The chip will reboot automatically and run the new firmware.
 
 # Status LED
 
