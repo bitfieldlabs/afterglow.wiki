@@ -1,5 +1,9 @@
-# Firmware Revisions
-This page summarizes the changes between firmware revisions
+# Firmware Revisions for AG 3.x
+
+* **3.04** Improved anti-ghosting. Handling of attract mode power saving.
+* **3.03** Afterglow configuration tool support.
+
+# Firmware Revisions for AG 1.x and 2.x
 
 * **1.08** More robust timer setup. Fixes issues when all lamps are sometimes flickering after startup.
 * **1.07** Pass-through mode when configuration switch 4 is active. Passes original column/row data through.
