@@ -3,7 +3,7 @@
 
 ## <img src="https://github.com/KDE/breeze-icons/blob/master/icons/actions/16/edit-download.svg" width="32"> Download
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/9/95/Tux-icon-mono.svg" width="32"> Linux AppImage Version 0.7: [Download](https://github.com/bitfieldlabs/afterglow/raw/master/afterglow_config/binaries/linux/afterglow_config_linux_newest-x86_64.AppImage)
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/95/Tux-icon-mono.svg" width="32"> Linux AppImage Version 0.7.1: [Download](https://github.com/bitfieldlabs/afterglow/raw/master/afterglow_config/binaries/linux/afterglow_config_linux_newest-x86_64.AppImage)
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/2/2b/Windows_logo_2012-Black.svg" width="32"> Windows Version 0.7: [Download](https://github.com/smyp/afterglow/raw/master/afterglow_config/binaries/win/afterglow_config_win_newest.zip)
 
